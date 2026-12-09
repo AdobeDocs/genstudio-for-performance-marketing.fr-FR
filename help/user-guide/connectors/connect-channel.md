@@ -40,14 +40,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: '275'
-ht-degree: 1%
+source-wordcount: '333'
+ht-degree: 0%
 ---
 # Connexion à un compte de média payant
 
-Un _compte média payant_ fait référence à un compte sur une plateforme publicitaire tierce où les entreprises gèrent et exécutent des campagnes publicitaires payantes. Ces comptes sont utilisés pour promouvoir des produits, des services ou des marques par le biais de canaux payants, tels que les plateformes de médias sociaux et les réseaux d’affichage. En connectant un compte de média payant à GenStudio for Performance Marketing, vous pouvez rationaliser l’échange de données, [surveiller les performances des campagnes dans Insights](/help/user-guide/insights/overview.md) et [proposer de nouveaux emplacements publicitaires avec Activer](/help/user-guide/activation/overview.md).
+Un _compte de média payant_ fait référence à un compte sur une plateforme publicitaire tierce où les entreprises gèrent et exécutent des campagnes publicitaires payantes. Ces comptes sont utilisés pour promouvoir des produits, des services ou des marques par le biais de canaux payants, tels que les plateformes de médias sociaux et les réseaux d’affichage. En connectant un compte de média payant à GenStudio for Performance Marketing, vous pouvez rationaliser l’échange de données, [surveiller les performances des campagnes dans Insights](/help/user-guide/insights/overview.md) et [diffuser de nouveaux emplacements publicitaires avec Activer](/help/user-guide/activation/overview.md).
+
+Si le contrôle d’accès basé sur un projet est activé, vérifiez le [projet actif](/help/user-guide/work-with-projects.md) et le compte connecté prévu. Les comptes connectés peuvent être affectés à un ou plusieurs projets ou rendus disponibles dans [!DNL GenStudio for Performance Marketing]. Ces affectations s’appliquent à la fois aux informations et à l’activation. Voir [Attribuer un compte connecté à des projets](/help/user-guide/work-with-projects.md#assign-a-connected-account-to-projects). Si le compte connecté attendu n’est pas disponible, demandez à votre administrateur de vérifier l’accès.
 
 ## Ingestion des données
 
@@ -55,7 +57,7 @@ Dans un premier temps, GenStudio for Performance Marketing importe les données 
 
 >[!BEGINSHADEBOX]
 
-**Politique d’ingestion et de conservation des données**
+**Politique d&#39;ingestion et de conservation des données**
 
 GenStudio for Performance Marketing conserve les données de canal pendant 13 mois. Cette politique de conservation comprend les six mois de données ingérées lors de la connexion initiale, assurant une analyse complète des données historiques et la création de rapports.
 
@@ -64,15 +66,15 @@ GenStudio for Performance Marketing conserve les données de canal pendant 13 mo
 
 ## Connexion à un compte de média payant
 
-1. Cliquez sur le **[!UICONTROL ... Plus]** dans le volet de navigation inférieur gauche.
+1. Cliquez sur les points de suspension **[!UICONTROL ... Plus]** dans le volet de navigation inférieur gauche.
 
-1. Sélectionnez **[!UICONTROL Paramètres]** avec l’icône engrenage.
+1. Select **[!UICONTROL Paramètres]** avec l’icône de rouage.
 
 1. Dans _[!UICONTROL Paramètres]_, choisissez un type de connecteur dans la section _[!UICONTROL Connecteurs de données]_, puis cliquez sur **[!UICONTROL Connecter]**.
 
-   Si des comptes connectés existent déjà, vous pouvez cliquer sur _comptes connectés_ pour afficher une liste de noms, de détails et de statuts de compte.
+   Si des comptes connectés existent déjà, vous pouvez cliquer sur _comptes connectés_ pour afficher une liste de noms de comptes, de détails et de statuts.
 
-1. Sélectionnez le type de connecteur. Consultez la page d’aide spécifique pour le type de connecteur que vous avez sélectionné pour les conditions préalables et pour terminer les étapes de connexion :
+1. Select le type de connecteur. Consultez la page d’aide spécifique pour le type de connecteur que vous avez sélectionné pour les conditions préalables et pour terminer les étapes de connexion :
 
    - [Google Campaign Manager 360](google-cm360.md)
    - [LinkedIn](linkedin-ads.md)

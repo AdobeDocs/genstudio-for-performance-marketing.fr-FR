@@ -38,22 +38,24 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1696'
 ht-degree: 2%
 ---
 # Utilisation de modèles
 
-GenStudio for Performance Marketing permet aux créateurs de contenu de produire rapidement du contenu marketing cohérent sur la marque à l’aide de _modèles_. Un modèle réduit considérablement le temps et les efforts requis pour générer un nouveau contenu en fournissant un point de départ qui inclut des dispositions et des éléments de conception préconfigurés. Pour commencer, chargez un modèle personnalisé dans [!DNL Content] ou utilisez un modèle de démarrage dans [!DNL Create]. Les [modèles de démarrage](/help/user-guide/templates/starter-templates.md) offrent un moyen rapide de commencer par une conception standard, tandis qu’un modèle personnalisé vous permet d’utiliser vos conceptions et mises en page uniques.
+Si le contrôle d’accès basé sur un projet est activé, [sélectionnez votre projet](/help/user-guide/work-with-projects.md) et vérifiez que le modèle requis est disponible avant de créer une expérience. Ne supposez pas qu’un modèle partagé appartient au projet actif ou que le changement de projet modifie son partage.
+
+GenStudio for Performance Marketing permet aux créateurs de contenu de produire rapidement du contenu marketing sur la marque cohérent à l’aide de _modèles_. Un modèle réduit considérablement le temps et les efforts requis pour générer un nouveau contenu en fournissant un point de départ qui inclut des dispositions et des éléments de conception préconfigurés. Pour commencer, chargez un modèle personnalisé dans [!DNL Content] ou utilisez un modèle de démarrage dans [!DNL Create]. Les [modèles de démarrage](/help/user-guide/templates/starter-templates.md) offrent un moyen rapide de commencer par une conception standard, tandis qu’un modèle personnalisé vous permet d’utiliser vos conceptions et mises en page uniques.
 
 Bien que GenStudio for Performance Marketing ne prenne pas en charge la création directe de modèles dans l’application, vous pouvez facilement concevoir et préparer des modèles à l’aide d’outils de conception courants, tels qu’Adobe InDesign, Illustrator ou Express. Une fois la conception terminée, vous pouvez l’adapter pour l’utiliser dans GenStudio for Performance Marketing. Commencez à utiliser des modèles en procédant comme suit :
 
-1. **Concevoir le modèle** : utilisez votre outil de conception préféré pour créer la disposition visuelle de votre [modèle avec des éléments](#template-elements) tels qu’un pré-titre, un titre, un corps, un CTA, des images et un pied de page.
+1. **Concevoir votre modèle** : utilisez votre outil de conception préféré pour créer la disposition visuelle de votre [modèle avec des éléments](#template-elements) tels qu’un pré-titre, un titre, un corps, un CTA, des images et un pied de page.
 
-2. **Coder votre modèle** : convertissez votre conception en HTML et en CSS intégré pour vous assurer qu’il est propre et réactif sur différents appareils. Tenez compte des [directives d’accessibilité](accessibility-for-templates.md) pour atteindre votre audience maximale prévue.
+2. **Codez votre modèle** : convertissez votre conception en HTML et en CSS intégré pour vous assurer qu’il est propre et réactif sur différents appareils. Tenez compte des [consignes d’accessibilité](accessibility-for-templates.md) pour atteindre plus facilement le maximum d’audience prévue.
 
-3. **Préparation pour GenStudio for Performance Marketing** : adaptez votre modèle HTML à l’aide du langage de modèle Handlebars. Insérez des espaces réservés pour indiquer où GenStudio for Performance Marketing doit générer du contenu dynamiquement. Consultez la section Comment [personnaliser un modèle](customize-template.md) pour GenStudio for Performance Marketing.
+3. **Préparer pour GenStudio for Performance Marketing** : adaptez votre modèle HTML à l’aide du langage de modèle Handlebars. Insérez des espaces réservés pour indiquer où GenStudio for Performance Marketing doit générer du contenu dynamiquement. Découvrez comment [personnaliser un modèle](customize-template.md) pour GenStudio for Performance Marketing.
 
 En suivant ces étapes, vous pouvez créer des modèles professionnels et efficaces, prêts à être utilisés dans GenStudio for Performance Marketing, ce qui vous permet de produire rapidement et efficacement du contenu intégré à la marque.
 
@@ -65,11 +67,11 @@ Voici une liste des éléments utilisés dans les modèles et quelques détails 
 
 | **Élément** | **Canal** | **Description** |
 |----------------------|------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Preheader** | E-mail | Une ligne d’objet secondaire dans un e-mail, généralement entre 40 et 50 caractères, qui améliore la ligne d’objet principale. Il est visible dans la boîte de réception à côté de l’objet avant l’ouverture de l’e-mail. |
+| **Pré-Titre** | E-mail | Une ligne d’objet secondaire dans un e-mail, généralement entre 40 et 50 caractères, qui améliore la ligne d’objet principale. Il est visible dans la boîte de réception à côté de l’objet avant l’ouverture de l’e-mail. |
 | **En-tête** | E-mail | La section supérieure de l’e-mail que le destinataire voit lors de l’ouverture de l’e-mail donne le ton et fournit un contexte pour le contenu inclus. |
 | **Titre** | Annonce Meta, Bannières et affichages, LinkedIn | Le premier contenu que le destinataire voit doit être attrayant pour capter son intérêt. |
 | **Sous-titre** | E-mail, bannière et publicité display | Un élément de texte secondaire qui prend en charge le titre. Il est généralement concis et conçu pour compléter le titre principal, attirant l&#39;attention du lecteur plus loin dans le contenu. |
-| **Texte d’introduction** | LinkedIn | Le message principal transmet le message principal, comme la copie du corps. Il peut utiliser jusqu’à 150 caractères, y compris les espaces, quatre émoticônes au maximum et la ponctuation. |
+| **Texte d&#39;introduction** | LinkedIn | Le message principal transmet le message principal, comme la copie du corps. Il peut utiliser jusqu’à 150 caractères, y compris les espaces, quatre émoticônes au maximum et la ponctuation. |
 | **Corps** | E-mail, publicité Meta, bannières et publicités display | Le texte principal de l’annonce véhicule le message principal. Il doit être engageant, informatif et persuasif pour encourager l&#39;action souhaitée de la part du public. |
 | **CTA** | E-mail, publicité Meta, bannières et publicités display, LinkedIn | Un bouton call-to-action utilise une expression et un lien pour encourager le destinataire à effectuer une action spécifique, comme cliquer sur un lien ou effectuer un achat. |
 | **Images** | E-mail, publicité Meta, bannières et publicités display, LinkedIn | Améliorez l’attrait visuel, fractionnez le texte et prenez en charge le message. Les images doivent être de haute qualité et accrocheuses. |
@@ -78,15 +80,15 @@ Voici une liste des éléments utilisés dans les modèles et quelques détails 
 
 >[!TIP]
 >
->Consultez les [noms de champ reconnus](customize-template.md#recognized-field-names) pris en charge par GenStudio for Performance Marketing pour les modèles de chaque type de canal.
+>Affichez les [noms de champ reconnus](customize-template.md#recognized-field-names) pris en charge par GenStudio for Performance Marketing pour les modèles de chaque type de canal.
 
 ## Personnaliser le modèle
 
-Vous [personnalisez votre modèle](customize-template.md) à utiliser dans GenStudio for Performance Marketing en insérant des espaces réservés de contenu, ou des champs, que l’IA générative utilise pour insérer du contenu. GenStudio for Performance Marketing reconnaît certains champs, tels que le champ `body`, et adhère aux directives de canal configurées pour la marque sélectionnée.
+Vous [personnalisez votre modèle](customize-template.md) pour l’utiliser dans GenStudio for Performance Marketing en insérant des espaces réservés de contenu, ou des champs, que l’IA générative utilise pour insérer du contenu. GenStudio for Performance Marketing reconnaît certains champs, tels que le champ `body`, et adhère aux instructions de canal configurées pour la marque sélectionnée.
 
 >[!TIP]
 >
->Suivez les [directives d’accessibilité](accessibility-for-templates.md) et [bonnes pratiques](/help/user-guide/templates/best-practices-for-templates.md) afin de toucher davantage d’audiences et d’offrir une expérience optimale.
+>Suivez les [consignes d’accessibilité](accessibility-for-templates.md) et les [bonnes pratiques](/help/user-guide/templates/best-practices-for-templates.md) afin de toucher davantage d’audiences et d’offrir une expérience optimale.
 
 ## Gérer les modèles
 
@@ -94,22 +96,22 @@ La galerie _[!DNL Templates]_&#x200B;affiche votre inventaire de modèles person
 
 ### Rechercher des modèles
 
-Chaque vue de [!DNL Content] fournit des options de filtre permettant d’affiner votre recherche de la ressource, de l’expérience ou du modèle idéal. Il existe des filtres basés sur [directives](/help/user-guide/guidelines/overview.md), [mots-clés](../content/asset-details.md#user-defined-metadata) et [catégories d’attributs](/help/user-guide/insights/attributes.md#categories) pour limiter les résultats de recherche.
+Chaque vue [!DNL Content] fournit des options de filtre pour affiner votre recherche de la ressource, de l’expérience ou du modèle idéal. Il existe des filtres basés sur [des directives](/help/user-guide/guidelines/overview.md), [des mots-clés](../content/asset-details.md#user-defined-metadata) et [des catégories d’attributs](/help/user-guide/insights/attributes.md#categories) pour limiter les résultats de recherche.
 
 Par exemple, vous pouvez rechercher un modèle d’un type de canal ou d’un format spécifique que vous avez créé :
 
-- **[!UICONTROL Créé par]** : limite la liste _[!UICONTROL Modèles]_ pour n’afficher que les modèles créés par vous ou par une personne spécifique.
-- **[!UICONTROL Format]** : limite la liste _[!UICONTROL Modèles]_ aux modèles conçus pour un format spécifique.
+- **[!UICONTROL Créé par]** : limite la liste _[!UICONTROL Modèles]_ pour n’afficher que les modèles créés par vous-même ou par une personne spécifique.
+- **[!UICONTROL Format]** : limite la liste _[!UICONTROL Modèles]_ à l’affichage de modèles conçus pour un format spécifique.
 
 Les émissions suivantes filtrent par type de canal, comme les e-mails, les publicités display, les publicités Meta et les publicités LinkedIn.
 
-![Liste des modèles de contenu](/help/assets/content-templates-filter.png "Rechercher les modèles LinkedIn"){width="650" zoomable="yes"}
+![Liste des modèles de contenu](/help/assets/content-templates-filter.png "Recherchez les modèles LinkedIn"){width="650" zoomable="yes"}
 
-La fonctionnalité de recherche de modèles est disponible lors de la [!UICONTROL Créer] lors de la sélection d’un modèle pour les médias propriétaires ou payants. Si certaines options de filtre ne sont pas visibles, cela indique qu’aucun modèle du référentiel ne correspond aux critères de métadonnées correspondants. Assurez-vous que les modèles sont correctement balisés avec des métadonnées afin de les rendre détectables via ces filtres.
+La fonctionnalité de recherche de modèles est disponible lors de la [!UICONTROL Création] lors de la sélection d’un modèle pour les médias propriétaires ou payants. Si certaines options de filtre ne sont pas visibles, cela indique qu’aucun modèle du référentiel ne correspond aux critères de métadonnées correspondants. Assurez-vous que les modèles sont correctement balisés avec des métadonnées afin de les rendre détectables via ces filtres.
 
 ### Ajouter un modèle
 
-Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et prêt à être utilisé dans GenStudio for Performance Marketing en suivant les instructions de la section [&#x200B; Personnaliser les modèles &#x200B;](customize-template.md).
+Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et prêt à être utilisé dans GenStudio for Performance Marketing en suivant les instructions de la section [Personnaliser les modèles](customize-template.md).
 
 **Pour ajouter un modèle** :
 
@@ -119,13 +121,13 @@ Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et 
 
 1. Dans le volet _[!UICONTROL Ajouter votre modèle approuvé]_, choisissez le type de modèle. Recherchez ensuite le fichier de modèle HTML ou faites glisser le fichier de modèle HTML vers l’espace de dépôt. Cliquez sur **[!UICONTROL Suivant]**.
 
-   ![Types de modèle dans le volet](/help/assets/template-choose-type.png){width="500" zoomable="yes"}
+   ![Types de modèles dans le volet](/help/assets/template-choose-type.png){width="500" zoomable="yes"}
 
-1. Dans le volet _[!UICONTROL Vérifier les champs détectés]_ passez en revue les champs. Vérifiez que vous utilisez le modèle correct et que tous les détails sont conformes aux attentes.
+1. Dans le volet _[!UICONTROL Vérifier les champs détectés]_, passez en revue les champs. Vérifiez que vous utilisez le modèle correct et que tous les détails sont conformes aux attentes.
 
    >[!TIP]
    >
-   >Si les détails du modèle ne sont pas corrects, cliquez sur **[!UICONTROL Précédent]** et revenez à l’étape précédente. Chargez le fichier de modèle corrigé. Vous pouvez également utiliser l’[éditeur de code de modèle](/help/user-guide/templates/code-editor.md) pour apporter des corrections simples.
+   >Si les détails du modèle ne sont pas corrects, cliquez sur **[!UICONTROL Précédent]** et revenez à l&#39;étape précédente. Chargez le fichier de modèle corrigé. Vous pouvez également utiliser l’[éditeur de code de modèle](/help/user-guide/templates/code-editor.md) pour apporter des corrections simples.
 
 1. Examinez les champs détectés automatiquement. Dans l’affichage à deux panneaux Aperçu/Code, le panneau de gauche affiche un aperçu en direct du modèle avec des zones détectées en surbrillance colorée.La barre latérale droite affiche la liste des champs de tous les champs détectés avec leur état d’emplacement actuel. Les champs sont balisés avec la notation handlebars (par exemple, `{{headline}}`, `{{body}}`, `{{image}}`) visible dans l’onglet Code .
 
@@ -133,9 +135,9 @@ Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et 
 
    ![Champs de prévisualisation détectés](/help/assets/template-detected-fields.png){width="650" zoomable="yes"}
 
-1. Si une zone n’a pas été détectée automatiquement, passez la souris sur celle-ci dans le panneau d’aperçu pour afficher la fonction **pointage vers balise**. Cliquez sur pour attribuer une balise handlebars et définir l&#39;état d&#39;emplacement correct.
+1. Si une zone n’a pas été détectée automatiquement, passez la souris dessus dans le panneau d’aperçu pour voir la fonctionnalité **survoler pour baliser**. Cliquez sur pour attribuer une balise handlebars et définir l&#39;état d&#39;emplacement correct.
 
-   ![Fonction de survol pour baliser affichant les états des emplacements pour un champ de logo](/help/assets/template-slot-state.png){width="500" zoomable="yes"}
+   ![Fonctionnalité de survol à l’étiquetage affichant les états d’emplacement pour un champ de logo](/help/assets/template-slot-state.png){width="500" zoomable="yes"}
 
    >[!TIP]
    >
@@ -146,18 +148,18 @@ Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et 
    > | **État de l’emplacement** | **Description** | **Utiliser pour** |
    > |---|---|---|
    > | **Autre (modifiable)** | L’IA génère du contenu pour ce champ au moment de l’exécution ou permet la modification manuelle d’un champ personnalisé. | Headlines, body copy, CTA — partout où une variation d&#39;IA est souhaitée. Ou des champs personnalisés pour la modification manuelle ou les permutations de fragments de contenu. |
-   > | **Fixe** | Le champ ne peut pas être modifié par l’IA ou les utilisateurs. | Avertissements juridiques, notes de bas de page réglementaires, liens de désabonnement. |
+   > | **Corrigé** | Le champ ne peut pas être modifié par l’IA ou les utilisateurs. | Avertissements juridiques, notes de bas de page réglementaires, liens de désabonnement. |
 
 1. Vous pouvez également modifier manuellement l’HTML dans l’onglet Code et cliquer sur le bouton **[!UICONTROL Détecter automatiquement les champs]** pour réexécuter la détection et mettre à jour la liste des champs.
 
-1. Cliquez sur **[!UICONTROL Suivant]** lorsque vous êtes satisfait(e) de l’aperçu du modèle.
+1. Cliquez sur **[!UICONTROL Suivant]** lorsque vous êtes satisfait de l&#39;aperçu du modèle.
 
-1. Dans _[!UICONTROL Fournir des détails sur le modèle et télécharger]_, nommez votre modèle et sélectionnez un type **[!UICONTROL Canal]**.
+1. Dans _[!UICONTROL Fournir des détails de modèle et charger]_, nommez votre modèle et sélectionnez un type **[!UICONTROL Canal]**.
 
    Le nom du modèle et le type de canal sont obligatoires. Les exigences supplémentaires peuvent inclure :
 
-   - **&#x200B;**&#x200B;: nécessite des proportions
-   - **Bannière et publicité display** : nécessite des dimensions.
+   - **Meta** : nécessite des proportions
+   - **Bannière et publicité display** : nécessite des dimensions
 
 1. Ajoutez autant de détails que possible pour améliorer l’identification du modèle dans les recherches et le filtrage.
 
@@ -165,7 +167,7 @@ Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et 
 
 ### Actualiser le modèle
 
-Les modèles peuvent inclure des fichiers statiques, tels que des icônes ou des logos. Le [contenu statique](/help/user-guide/templates/customize-template.md#static-content) n’est pas stocké après la création de l’aperçu du modèle. GenStudio for Performance Marketing continue de référencer le lien source fourni dans le modèle. Utilisez l’option Actualiser pour mettre à jour l’aperçu du modèle avec les dernières versions de ces ressources.
+Les modèles peuvent inclure des fichiers statiques, tels que des icônes ou des logos. [Le contenu statique](/help/user-guide/templates/customize-template.md#static-content) n&#39;est pas stocké après la création de l&#39;aperçu du modèle. GenStudio for Performance Marketing continue de référencer le lien source fourni dans le modèle. Utilisez l’option Actualiser pour mettre à jour l’aperçu du modèle avec les dernières versions de ces ressources.
 
 **Pour actualiser le modèle** :
 
@@ -187,7 +189,7 @@ Recherchez et utilisez un modèle existant dans GenStudio for Performance Market
 
 3. Cliquez sur **[!UICONTROL Créer une expérience]** (pinceau) dans le coin supérieur droit pour utiliser le modèle.
 
-4. Passez à [Créer](/help/user-guide/create/overview.md#create-use-cases) une expérience.
+4. Continuer à [créer](/help/user-guide/create/overview.md#create-use-cases) une expérience.
 
 ## Modèles AJO et Marketo
 
@@ -199,8 +201,8 @@ Pour utiliser les modèles Marketo de votre bibliothèque Marketo Engage dans Ge
 
 Les modèles d’application reconnus sont les suivants :
 
-- **&#x200B;**&#x200B;: `{{profile.*}}`, `{{context.*}}`
-- **&#x200B;**&#x200B;: `{{my.*}}`, `{{lead.*}}`, `{{system.*}}`
+- **AJO** : `{{profile.*}}`, `{{context.*}}`
+- **Marketo** : `{{my.*}}`, `{{lead.*}}`, `{{system.*}}`
 
 >[!BEGINSHADEBOX]
 

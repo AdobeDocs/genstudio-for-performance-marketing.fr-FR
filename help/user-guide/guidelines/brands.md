@@ -1,6 +1,6 @@
 ---
-title: GenStudio for Performance Marketing  [!DNL Brands]
-description: Les  [!DNL Brands] sont une collection complète de ressources de marque (copie marketing, images, expériences, etc.) visant à informer la création de contenu aligné sur la marque.
+title: GenStudio for Performance Marketing [!DNL Brands]
+description: GenStudio for Performance Marketing [!DNL Brands] constituent une collection complète de ressources de marque (copie marketing, images, expériences, etc.) pour informer la création de contenu aligné sur la marque.
 feature: Brand Personalization, Variant Generation, Generative AI
 exl-id: 34cd40d5-8851-48c2-8bf3-5a07eea05013
 TQID: https://experienceleague.adobe.com/mZ70azBCwP8KshE6iX7hwGvEWawBkU36aDejZbAkRAY
@@ -31,30 +31,38 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8e0898054576454bad9ecdbd1a48b17f955e138
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 1526
+source-wordcount: '1669'
 ht-degree: 2%
-
 ---
-
 # [!DNL Brands] GenStudio for Performance Marketing
 
 Une marque distingue une organisation, un produit, un service ou un concept des autres. Certains aspects d&#39;une marque sont objectifs, comme un logo, tandis que d&#39;autres sont subjectifs, comme le ton de la voix.
 
-GenStudio for Performance Marketing utilise la richesse des informations de marque de votre [!DNL Brand], les associe à des informations [!DNL Product] et [!DNL Persona], et crée une identité de marque complète. Cette identité de marque est utilisée pour informer la création de contenu sur la marque à l’aide de la technologie d’IA générative d’Adobe.
+GenStudio for Performance Marketing utilise la richesse des informations de marque de votre [!DNL Brand], les associe aux informations [!DNL Product] et [!DNL Persona] et crée une identité de marque complète. Cette identité de marque est utilisée pour informer la création de contenu sur la marque à l’aide de la technologie d’IA générative d’Adobe.
+
+Grâce au contrôle d’accès basé sur un projet, les responsables système peuvent créer et publier des directives de marque dans n’importe quel projet auquel ils ont accès. Les utilisateurs peuvent parcourir les marques publiées dans les projets qui les intéressent, et pas seulement dans le projet actif. Parcourir une marque ne l’ajoute pas automatiquement au projet en cours. L’ancienne procédure de configuration distincte des autorisations de marque n’est pas requise. Voir [Utilisation de projets](/help/user-guide/work-with-projects.md).
 
 ## Gestion des marques
 
 Après avoir ajouté des directives de marque à GenStudio for Performance Marketing, vous pouvez les [gérer](/help/user-guide/guidelines/add-guidelines.md#manage-brands) et [publier](/help/user-guide/guidelines/add-guidelines.md#publish-brand). Leur publication les rend disponibles pour que votre équipe les utilise dans la génération de ressources.
 
-[!DNL Brands] peut être à l’état _Dépublié_ ou _Publié_. Les nouveaux [!DNL Brands] commencent comme _Dépubliés_.
+L&#39;état de [!DNL Brands] peut être _Dépublié_ ou _Publié_. Le nouveau [!DNL Brands] commence comme _Dépublié_.
 
 Vous devez [publier un [!DNL Brand]](/help/user-guide/guidelines/add-guidelines.md#publish-brand) pour le rendre disponible pour la génération de ressources par votre équipe.
 
-Les marques publiées peuvent être modifiées (les modifications sont immédiatement disponibles), dupliquées ou dépubliées. Seuls les [!DNL brands] publiés peuvent être utilisés pour créer et valider du contenu. Voir [Ajouter des directives](/help/user-guide/guidelines/add-guidelines.md#manage-brands).
+Les marques publiées peuvent être modifiées (les modifications sont immédiatement disponibles), dupliquées ou dépubliées. Seul le [!DNL brands] publié peut être utilisé pour créer et valider du contenu. Voir [Ajouter des instructions](/help/user-guide/guidelines/add-guidelines.md#manage-brands).
 
 Les [!DNL Brands] supprimés sont archivés pendant 30 jours et peuvent être récupérés au cours de cette période.
+
+## Partage de marques entre les projets
+
+Pour les organisations disposant d’un contrôle d’accès basé sur un projet, ajoutez une référence pour partager une marque accessible avec le projet actuel. Cela associe la marque au projet de destination sans la déplacer de son projet source.
+
+Dans le projet de destination, ouvrez **[!UICONTROL Marques]** et choisissez **[!UICONTROL Toutes les marques]** sous le groupe **[!UICONTROL Tous les projets]** dans le menu déroulant du filtre. Ouvrez le menu **[!UICONTROL Autres actions]** de la carte de marque, puis sélectionnez **[!UICONTROL Ajouter une référence]**.
+
+Voir [Partager une marque avec le projet actuel](/help/user-guide/work-with-projects.md#share-a-brand-with-the-current-project) pour la procédure illustrée.
 
 ## Directives sur les marques
 
@@ -64,9 +72,9 @@ Les directives donnent à GenStudio for Performance Marketing une image claire d
 >
 >Si vous téléchargez des directives de marque écrites dans une langue autre que l’anglais (ou si vous créez manuellement une marque à l’aide d’une langue autre que l’anglais), GenStudio for Performance Marketing les affiche dans la même langue.
 
-Certaines instructions de canal, extraites des [instructions de plateforme et normes d’accessibilité ADA](/help/user-guide/guidelines/overview.md#compliance), sont préremplies comme valeurs par défaut.
+Certaines instructions de canal, extraites des [instructions de plateforme et des normes d’accessibilité ADA](/help/user-guide/guidelines/overview.md#compliance), sont préremplies comme valeurs par défaut.
 
-![Directives relatives à la marque](/help/assets/brands.png){width="600" zoomable="yes"}
+![Recommandations relatives à la marque](/help/assets/brands.png){width="600" zoomable="yes"}
 
 Les sections de directives suivantes détaillent chaque catégorie de directives, des exemples de directives et des résultats potentiels. Les exemples de consignes sont des exemples d’entrées qui façonnent la sortie des résultats (exemples de résultats ci-dessous). Utilisez-les pour éclairer vos propres consignes de marque.
 
@@ -76,25 +84,25 @@ Le tableau suivant présente chaque catégorie de directives vocales de marque e
 
 | Catégorie d&#39;instructions | Description | Bonnes pratiques |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Ton de la voix] | Personnalité de la marque exprimée par la communication écrite | Utilisez des mots descriptifs pour exprimer clairement l&#39;émotion et le ton de la marque. <br>_Exemples_ : « authentique », « ludique »<br><br>Soyez concis (3 à 6 directives) et concentrez-vous sur les principaux attributs vocaux de la marque.<br><br>Sélectionnez des mots/expressions cohérents sur l’ensemble des canaux de communication afin de créer une identité de marque cohérente. |
+| [!UICONTROL Ton de la voix] | Personnalité de la marque exprimée par la communication écrite | Utilisez des mots descriptifs pour exprimer clairement l&#39;émotion et le ton de la marque. <br>_Exemples_ : « authentique », « ludique »<br><br>Soyez concis (3 à 6 directives) et concentrez-vous sur les principaux attributs vocaux de la marque.<br><br>Mots/expressions Select cohérents sur l’ensemble des canaux de communication pour créer une identité de marque cohérente. |
 | [!UICONTROL Valeurs de marque] | Principes qui sous-tendent la culture de marque, l’expérience client et les stratégies commerciales | Utilisez des mots descriptifs pour décrire la mission, la vision et les besoins du public de la marque. <br>_Exemples_ : « authenticité », « inspirant », « progressif »<br><br>Soyez concis (3 à 6 directives) et concentrez-vous sur les valeurs/thèmes de base de la marque. |
-| [!UICONTROL Instructions éditoriales] | Directives de communication définissant les bonnes pratiques pour l’élaboration des messages de marque | Utilisez des expressions positives (5 à 10 directives) pour établir une base solide.<br>_Exemples_ : « Utilisez un langage simple et accessible » au lieu de « Évitez d’utiliser du jargon »<br><br>Fournissez des conseils clairs et pratiques. <br>_Exemples_ : « Conserver les phrases de moins de 20 mots » au lieu de « Être concis »<br><br>Reflétez le style de votre marque, par exemple en utilisant des préférences de syntaxe spécifiques. <br>_Exemples_ : « Utilisez un tiret cadratin au lieu du signe deux-points », « Utilisez un cas de phrase »<br><br>Établissez des directives précises qui maintiennent la cohérence entre les sorties. |
+| [!UICONTROL Instructions éditoriales] | Directives de communication définissant les bonnes pratiques pour l’élaboration des messages de marque | Utilisez des expressions positives (5 à 10 directives) pour établir une base solide.<br>_Exemples_ : « Utilisez un langage simple et accessible » au lieu de « Évitez d’utiliser du jargon »<br><br>Fournissez des conseils clairs et pratiques. <br>_Exemples_ : « Conserver les phrases de moins de 20 mots » au lieu de « Être concis »<br><br>Refléter le style de votre marque, par exemple en utilisant des préférences de syntaxe spécifiques. <br>_Exemples_ : « Utilisez un tiret cadratin au lieu d’un signe deux-points », « Utilisez un cas de phrase »<br><br>Créez des directives précises qui maintiennent la cohérence entre les sorties. |
 | [!UICONTROL Restrictions éditoriales] | Directives de communication définissant les éléments à éviter dans les messages de marque | Utilisez des expressions négatives directes (directives 5 à 10) pour spécifier ce qui doit être évité. <br>_Exemple_ : « Évitez d’utiliser... »<br><br>Fournissez des conseils clairs et pratiques. <br>_Exemple_ : « Évitez les questions rhétoriques » |
 
 ### Instructions relatives aux images
 
-Le tableau suivant présente chaque catégorie d’instructions relatives aux images et les valeurs associées. Vous devez [établir une catégorie](add-guidelines.md#add-brands) telle que « Directives générales sur l’art » ou « Photographie de produit » pour appliquer les directives sur les images.
+Le tableau suivant présente chaque catégorie d’instructions relatives aux images et les valeurs associées. Vous devez [établir une catégorie](add-guidelines.md#add-brands), telle que « Directives générales relatives à l&#39;art » ou « Photographie de produit », pour appliquer les directives relatives aux images.
 
 | Catégorie d&#39;instructions | Description | Valeurs |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Description] | Ajout d’informations générales pour la catégorie spécifique de directives relatives aux images, telles que « Photographie de produit » ou « Directives générales relatives aux objets d’art ». | Extrait de documents de directives et configurable manuellement <br><br>_Exemple de directive générale sur les objets d’art_ : « Directives qui s’appliquent aux images qui ne sont pas des photographies, telles que des illustrations et des rendus 3D » |
-| [!UICONTROL &#x200B; Type de contenu &#x200B;] | Types de contenu disponibles pour une image | _Art_ ou _Photo_ |
+| [!UICONTROL Description] | Ajout d’informations générales pour la catégorie spécifique de directives relatives aux images, telles que « Photographie de produit » ou « Directives générales relatives aux objets d’art ». | Extrait de documents de directives et configurable manuellement <br><br>_Exemple de directive générale sur l’art_ : « Directives qui s’appliquent aux images qui ne sont pas des photographies, telles que les illustrations et les rendus 3D » |
+| [!UICONTROL Type de contenu] | Types de contenu disponibles pour une image | _Art_ ou _Photo_ |
 | Composition | Détails concernant le placement des objets, l&#39;appareil photo et les techniques de photographie | Extrait de documents d’instructions et configurable manuellement |
 | [!UICONTROL Environnement] | Détails concernant l’environnement, tels que les éléments d’arrière-plan dans l’image | _Exemple_ : « Préférez un environnement ensoleillé » |
-| [!UICONTROL Couleur] | Détails concernant la famille de couleurs, la température des couleurs, les couleurs primaires/secondaires/tertiaires, la teinte, la saturation, le contraste | Extrait de documents de directives et configurable manuellement <br><br>_Exemples_ : « Assurez-vous que le produit est l’objectif principal avec un minimum de distractions », « Couleurs vives » |
-| [!UICONTROL Éclairage] | Détails généraux ou spécifiques concernant l&#39;éclairage | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Placez un voyant lumineux devant la personne » |
-| [!UICONTROL Humeur &#x200B;] | Décrit la sensation d’une image | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Les images doivent toujours représenter des thèmes positifs et joyeux » |
-| [!UICONTROL Restrictions &#x200B;] | Éléments à éviter indépendamment des autres directives | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Évitez de prendre des photos dans un environnement nuageux », « Évitez les thèmes négatifs », « Les couleurs ne peuvent pas être lavées » |
+| [!UICONTROL Couleur] | Détails concernant la famille de couleurs, la température des couleurs, les couleurs primaires/secondaires/tertiaires, la teinte, la saturation, le contraste | Extrait de documents de directives et configurable manuellement <br><br>_Exemples_ : « Assurez-vous que le produit est la cible principale avec le moins de distractions possible », « Couleurs vives » |
+| [!UICONTROL Éclairage] | Détails généraux ou spécifiques concernant l&#39;éclairage | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Placez un feu de signalisation devant la personne » |
+| [!UICONTROL Humeur] | Décrit la sensation d’une image | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Les images doivent toujours représenter des thèmes positifs et joyeux » |
+| [!UICONTROL Restrictions] | Éléments à éviter indépendamment des autres directives | Extrait de documents de directives et configurable manuellement <br><br>_Exemple_ : « Évitez de prendre des photos dans un environnement nuageux », « Évitez les thèmes négatifs », « Les couleurs ne peuvent pas être lavées » |
 
 ### Instructions relatives aux canaux
 
@@ -104,19 +112,19 @@ Le tableau suivant présente chaque section de canal, les canaux pour lesquels e
 
 | Sections | Canaux | Description | Bonnes pratiques |
 | ------------------| --------- | --------- | -------- |
-| Général | e-mail, Meta, bannière et publicité display | Un second objet ou texte d’aperçu d’e-mail | Définissez le ton/l’émotion global(e) pour qu’il/elle soit cohérent(e) dans tous les e-mails (2-5 instructions).<br>_Exemples_ : « Maintenir un ton amical et accessible », « Éviter les propos trop formels »<br><br> |
+| Général | e-mail, Meta, bannière et publicité display | Un second objet ou texte d’aperçu d’e-mail | Définissez le ton/l’émotion global(e) pour qu’il/elle soit cohérent(e) dans tous les e-mails (2 à 5 instructions).<br>_Exemples_ : « Maintenir un ton amical et accessible », « Éviter tout langage trop formel »<br><br> |
 | Objet | email | Un titre attrayant et intéressant pour résumer le contenu d’un e-mail | Fournissez des conseils spécifiques (2 à 5 directives) sur le ton, la longueur, etc. Ajoutez des lignes d’objet précédemment réussies dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemple_ : « Aligner l’objet sur le corps de l’e-mail » |
 | Pré-titre | email | Un second objet ou texte d’aperçu d’e-mail | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez des pré-titres précédemment réussis dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemple_ : « Limiter à 60-80 caractères » |
-| Titre | e-mail, Meta, bannières et publicités display, LinkedIn | Un titre ou une phrase qui attire l&#39;attention du lecteur | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez des titres qui ont réussi précédemment dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Utilisez des instructions pointues pour attirer l’attention ». |
-| Sous-titre | e-mail, bannière et publicité display | Un deuxième ou troisième titre ou expression pour attirer l&#39;attention du lecteur | Fournissez des conseils spécifiques (2 à 5 directives) qui définissent le ton, la longueur idéale, etc. Ajoutez des sous-titres qui ont réussi auparavant dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Utilisez des instructions pointues pour attirer l’attention ». |
-| Description | LinkedIn | Expressions descriptives qui définissent l&#39;émotion globale | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez des descriptions précédemment réussies dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Maintenir un ton amical et accessible ». |
-| Corps | e-mail, Meta, bannières et publicités display, LinkedIn | Contenu marketing comprenant des messages, des liens et des images | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez une copie précédemment réussie à la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Limiter à 80-100 caractères », « Éviter les acronymes excessifs ». |
-| Texte sur l’image | Meta, LinkedIn | Conseils spécifiques sur le ton, la longueur idéale, etc. du texte qui apparaît au-dessus des images | Fournissez des conseils spécifiques (1-2 phrases) sur le ton, la longueur idéale, etc. Ajoutez le texte précédemment réussi à la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Se concentrer sur le moment ». |
-| Call-to-action (CTA) | e-mail, Meta, bannière et publicité display | (Call to action) Instruction donnée au lecteur et qui inspire une réponse. Généralement un ou deux mots, comme `Get started` | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez les CTA précédemment réussis dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « N’utilisez pas la ponctuation de fin ». |
+| Titre | e-mail, Meta, bannières et publicités display, LinkedIn | Un titre ou une phrase qui attire l&#39;attention du lecteur | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez des titres qui ont précédemment réussi dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Utilisez des instructions pointues pour attirer l’attention » |
+| Sous-titre | e-mail, bannière et publicité display | Un deuxième ou troisième titre ou expression pour attirer l&#39;attention du lecteur | Fournissez des conseils spécifiques (2 à 5 directives) qui définissent le ton, la longueur idéale, etc. Ajoutez des sous-titres précédemment réussis dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Utilisez des instructions pointues pour attirer l’attention » |
+| Description | LinkedIn | Expressions descriptives qui définissent l&#39;émotion globale | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez des descriptions précédemment réussies dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Maintenir un ton convivial et accessible » |
+| Corps | e-mail, Meta, bannières et publicités display, LinkedIn | Contenu marketing comprenant des messages, des liens et des images | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez une copie précédemment réussie à la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Limiter à 80-100 caractères », « Éviter les acronymes excessifs » |
+| Texte sur l’image | Meta, LinkedIn | Conseils spécifiques sur le ton, la longueur idéale, etc. du texte qui apparaît au-dessus des images | Fournissez des conseils spécifiques (1-2 phrases) sur le ton, la longueur idéale, etc. Ajoutez le texte précédemment réussi à la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « Concentrez-vous sur le moment » |
+| Call-to-action (CTA) | e-mail, Meta, bannière et publicité display | (Call to action) Instruction donnée au lecteur et qui inspire une réponse. Généralement un ou deux mots, par exemple `Get started` | Fournissez des conseils spécifiques (2-5 directives) sur le ton, la longueur idéale, etc. Ajoutez les CTA précédemment réussis dans la section _Exemples_ pour une sortie de meilleure qualité.<br>_Exemples_ : « N’utilisez pas la ponctuation de fin » |
 
 #### Instructions relatives aux canaux par défaut
 
-Les instructions de canal par défaut suivantes pour [!DNL Brands] sont appliquées par canal, en fonction des bonnes pratiques du secteur et des spécifications individuelles de la plateforme.
+Les instructions de canal par défaut suivantes pour [!DNL Brands] sont appliquées par canal, en fonction des bonnes pratiques du secteur et des spécifications individuelles des plateformes.
 
 >[!BEGINTABS]
 
@@ -171,7 +179,7 @@ Add logos to your brand in the **[!UICONTROL Logos]** tab.
 
 ### Logos
 
-[!DNL Brand] logos servent de symboles visuels représentant l’identité, les valeurs et les produits d’une entreprise. Vous pouvez charger un ou plusieurs logos (sans dépasser 1 Go par fichier) pour un [!DNL Brand] aux formats JPG, JPEG, SVG ou PNG. Les logos peuvent être ajoutés lors de [!DNL Brand] création ou à partir de la vue _[!DNL Brands]individuelle_. Les logos peuvent être utilisés comme image miniature pour une [!DNL Brand] spécifique.
+Les logos [!DNL Brand] servent de symboles visuels représentant l&#39;identité, les valeurs et les produits d&#39;une entreprise. Vous pouvez charger un ou plusieurs logos (sans dépasser 1 Go par fichier) pour un [!DNL Brand] aux formats JPG, JPEG, SVG ou PNG. Les logos peuvent être ajoutés lors de la création de [!DNL Brand] ou à partir de la vue _[!DNL Brands]_ individuelle. Les logos peuvent être utilisés comme image miniature pour un [!DNL Brand] spécifique.
 
 Chaque logo chargé comprend les détails suivants dans la mosaïque du logo :
 
@@ -179,7 +187,7 @@ Chaque logo chargé comprend les détails suivants dans la mosaïque du logo :
 - Taille du fichier
 - Résolution
 
-Dans le menu d’actions (points de suspension) d’un logo, vous pouvez [afficher les détails d’un logo individuel et le gérer](/help/user-guide/guidelines/add-guidelines.md#manage-brands) :
+Dans le menu d&#39;actions (points de suspension) d&#39;un logo, vous pouvez [afficher les détails et gérer](/help/user-guide/guidelines/add-guidelines.md#manage-brands) un logo individuel :
 
 - **[!UICONTROL Afficher les détails]**
 - **[!UICONTROL Téléchargement]**
@@ -189,7 +197,7 @@ Dans le menu d’actions (points de suspension) d’un logo, vous pouvez [affich
 
 ### Couleurs
 
-Gérez les couleurs au sein de [!DNL Brands] individuels pour garantir un style de texte cohérent et accessible. Choisissez ou définissez les couleurs par un code hexadécimal ou RGB, et seules les couleurs unies sont prises en charge (l’opacité n’est pas prise en charge). Vous pouvez ajouter un nombre illimité de couleurs, les afficher dans un format de galerie et les renommer à partir de code hexadécimal ou RGB en un nom lisible par l’utilisateur.
+Gérer les couleurs dans des [!DNL Brands] individuels pour garantir un style de texte cohérent et accessible. Choisissez ou définissez les couleurs par un code hexadécimal ou RGB, et seules les couleurs unies sont prises en charge (l’opacité n’est pas prise en charge). Vous pouvez ajouter un nombre illimité de couleurs, les afficher dans un format de galerie et les renommer à partir de code hexadécimal ou RGB en un nom lisible par l’utilisateur.
 
 ![Couleurs de marque](/help/assets/colors.png){width="600" zoomable="yes"}
 
@@ -197,6 +205,6 @@ Dans le menu d’actions (points de suspension) d’une couleur, vous pouvez **[
 
 ## Validation de la marque
 
-Dans GenStudio for Performance Marketing, la validation de la marque joue un rôle essentiel, en conjonction avec les fonctionnalités d’IA génératives de [!DNL Brands], [!DNL Products] et [!DNL Personas]. Cela permet de s’assurer que tout votre contenu reste cohérent avec l’identité de votre marque et les préoccupations d’accessibilité.
+Dans GenStudio for Performance Marketing, la validation de la marque joue un rôle essentiel, conjointement avec la fonctionnalité d’IA générative de [!DNL Brands], [!DNL Products] et [!DNL Personas]. Cela permet de s’assurer que tout votre contenu reste cohérent avec l’identité de votre marque et les préoccupations d’accessibilité.
 
 Consultez [Validation de la marque](/help/user-guide/guidelines/brand-validation.md).

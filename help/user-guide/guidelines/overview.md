@@ -39,18 +39,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d94ff1dbb6f030f0fae6eaacdbb3600c0e09c580
-workflow-type: ht
-source-wordcount: 505
-ht-degree: 100%
-
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '546'
+ht-degree: 92%
 ---
-
 # Consignes destinées à GenStudio for Performance Marketing
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502933?captions=fre_fr&learn=on)
 
 Les consignes de GenStudio for Performance Marketing peuvent être chargées ou ajoutées manuellement dans GenStudio for Performance Marketing afin de capturer l’essence de l’identité d’une marque.
+
+Si le contrôle d’accès basé sur un projet est activé, [sélectionnez votre projet](/help/user-guide/work-with-projects.md) avant de créer des instructions relatives au projet. Les responsables système peuvent créer et publier des directives de marque dans tous les projets auxquels ils ont accès. Les utilisateurs peuvent voir les marques publiées dans les projets auxquels ils sont invités.
 
 Les consignes suivantes permettent de garantir que tout contenu généré par l’IA est adapté afin de s’aligner sur l’identité de marque et les spécifications d’accessibilité, ce qui permet une personnalisation efficace du contenu.
 

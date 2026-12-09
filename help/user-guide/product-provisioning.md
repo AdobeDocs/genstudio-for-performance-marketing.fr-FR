@@ -22,13 +22,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 473
+source-wordcount: '595'
 ht-degree: 1%
-
 ---
-
 # Configuration d’Adobe GenStudio for Performance Marketing
 
 Un administrateur système Adobe effectue les tâches d’approvisionnement initiales dans le [Adobe Admin Console](https://helpx.adobe.com/fr/enterprise/using/admin-console.html#Overview). Depuis Admin Console, un administrateur système Adobe peut accéder au profil de produit GenStudio et attribuer des licences de produit disponibles aux utilisateurs.
@@ -47,7 +45,7 @@ Dans Admin Console, le profil de produit définit les règles et les profils uti
 
 **Pour accéder au profil de produit GenStudio**
 
-1. Cliquez sur le lien **Commencer** dans l’e-mail de bienvenue pour accéder à [Adobe Admin Console](https://helpx.adobe.com/fr/enterprise/using/admin-console.html#Overview).
+1. Cliquez sur le lien **Commencer** de votre e-mail de bienvenue pour accéder au [Adobe Admin Console](https://helpx.adobe.com/fr/enterprise/using/admin-console.html#Overview).
 
 1. Connectez-vous à Admin Console à l’aide de votre Adobe ID.
 
@@ -55,9 +53,9 @@ Dans Admin Console, le profil de produit définit les règles et les profils uti
 
 1. Accédez à l’onglet _Produits_. Cet onglet affiche tous les produits Adobe achetés par votre organisation.
 
-1. Sélectionnez **&#x200B;**&#x200B;dans la liste des produits. La console affiche le profil de produit GenStudio, qui contient des informations essentielles sur les licences de produit achetées par votre entreprise. Il propose également des options pour gérer ces licences.
+1. Select **[!UICONTROL GenStudio]** dans la liste des produits. La console affiche le profil de produit GenStudio, qui contient des informations essentielles sur les licences de produit achetées par votre entreprise. Il propose également des options pour gérer ces licences.
 
-Vous êtes maintenant prêt à attribuer des licences aux utilisateurs (configuration) de GenStudio for Performance Marketing. Si vous vous êtes connecté à la mauvaise organisation, basculez vers la bonne organisation avant d’essayer d’attribuer des droits aux utilisateurs. Pour modifier votre organisation, cliquez sur le nom de l’organisation dans le coin supérieur droit et sélectionnez l’organisation **&#x200B;**.
+Vous êtes maintenant prêt à attribuer des licences aux utilisateurs (configuration) de GenStudio for Performance Marketing. Si vous vous êtes connecté à la mauvaise organisation, basculez vers la bonne organisation avant d’essayer d’attribuer des droits aux utilisateurs. Pour modifier votre organisation, cliquez sur le nom de l’organisation dans le coin supérieur droit et sélectionnez l’organisation **GenStudio**.
 
 ## Étape 2 : configurer les utilisateurs
 
@@ -67,7 +65,7 @@ L’attribution de privilèges d’accès aux utilisateurs dans Admin Console es
 >
 >Attribuez-vous les droits de gestionnaire système de GenStudio pour effectuer des tâches de gestion système dans GenStudio for Performance Marketing.
 
-**Conditions préalables** :
+**Conditions Préalables** :
 
 Préparez le provisionnement en identifiant d’abord les informations de base :
 
@@ -83,4 +81,14 @@ Vous pouvez ajouter des utilisateurs individuellement ou importer des informatio
 
 * [Gérer plusieurs utilisateurs et utilisatrices/chargement CSV en bloc](https://helpx.adobe.com/fr/enterprise/using/bulk-upload-users.html?lang=fr)
 
-Une fois que vous avez intégré les utilisateurs à GenStudio for Performance Marketing de votre entreprise, un gestionnaire de système GenStudio peut [configurer les directives relatives à la marque et aux médias de votre entreprise](get-started.md).
+Une fois que vous avez intégré les utilisateurs à GenStudio for Performance Marketing de votre organisation, un gestionnaire de système GenStudio peut [configurer les directives relatives à la marque et aux médias de votre organisation](get-started.md).
+
+## Contrôle d’accès basé sur un projet
+
+Pour les organisations qui passent au contrôle d’accès basé sur un projet, coordonnez la configuration du projet et les vérifications d’accès avec l’équipe de votre compte Adobe. La mise en service des produits n’est qu’une partie de la préparation de votre organisation au travail basé sur des projets.
+
+Voir [Migration vers le contrôle d’accès basé sur un projet](migrate-project-access-control.md) pour la préparation de l’administrateur et [Utilisation de projets](work-with-projects.md) pour la sélection quotidienne de projets. Continuez à utiliser les profils de produit standard décrits ci-dessus.
+
+Lors de la révision d’un groupe d’utilisateurs dans Admin Console, utilisez **[!UICONTROL Profils de produit attribués]** pour vérifier son affectation de profil. Cet exemple montre un profil de produit Collaborateurs affecté au groupe Collaborateurs du projet A. Le nom d&#39;un groupe ne remplace pas la vérification de ses affectations réelles.
+
+![Onglet Profils de produit attribués pour les collaborateurs du projet A affichant le profil des collaborateurs d’Adobe GenStudio](/help/assets/project-access-group-product-profile.png){width="700" zoomable="yes"}

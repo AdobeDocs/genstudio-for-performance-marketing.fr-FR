@@ -44,10 +44,10 @@ level_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '665'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '719'
+ht-degree: 78%
 ---
 # Commencer avec Adobe GenStudio for Performance Marketing
 
@@ -63,7 +63,13 @@ GenStudio for Performance Marketing utilise des informations sur votre marque et
 
 Les responsables système configurent Adobe GenStudio for Performance Marketing en saisissant ou en chargeant des informations spécifiques à l’organisation. Cette préparation permet de s’assurer que les éditeurs et éditrices de contenu, ainsi que les collaborateurs et collaboratrices, peuvent utiliser efficacement les fonctionnalités d’IA générative pour créer et réviser les ressources des campagnes. Une fois qu’un administrateur ou qu’une administratrice système Adobe a configuré l’instance de produit de votre organisation et attribué les autorisations de gestionnaire système GenStudio, la personne gestionnaire système GenStudio peut préparer le cadre d’IA générative sous-jacent du produit à l’aide de directives.
 
-### Étape 1 : ajouter des directives
+### Étape 1 : confirmer votre contexte de travail
+
+Commencez par [l&#39;approvisionnement du produit](product-provisioning.md). Si le contrôle d’accès basé sur un projet est activé dans votre organisation, confirmez le projet dans lequel vous allez travailler avant de créer des directives. Voir [Utilisation de projets](work-with-projects.md).
+
+Pour une organisation existante qui passe au contrôle d’accès basé sur un projet, coordonnez la configuration avec l’équipe de votre compte Adobe à l’aide des [conseils de migration des administrateurs](migrate-project-access-control.md). Ne recréez pas de ressources existantes lors de la première configuration.
+
+### Étape 2 : ajouter des instructions
 
 Les [directives](/help/user-guide/guidelines/overview.md) de marque permettent de saisir les caractéristiques de la marque. Les fonctionnalités d’IA générative sous-jacentes de GenStudio for Performance Marketing utilisent ces directives pour établir les mécanismes de sécurisation qui guident la génération de contenu. Vous pouvez soit charger des documents sur les [[!DNL Brands] directives](/help/user-guide/guidelines/brands.md), soit saisir manuellement les informations sur la marque.
 
@@ -82,15 +88,7 @@ Des directives complètes et ciblées sur vos [[!DNL Brands]](/help/user-guide/g
 
 Une personne gestionnaire système GenStudio peut préparer le cadre d’IA générative sous-jacent du produit en saisissant manuellement ou en chargeant les exigences spécifiques à la marque de votre organisation. Bien que la mise en place des directives de marque d’une organisation soit une action ponctuelle, vous pouvez réviser et améliorer ces directives en fonction de l’évolution de votre organisation, de sa croissance et des changements du marché.
 
-### Étape 2 : configurer un projet Adobe Admin Console pour GenStudio [!DNL Brands]
-
-Les administrateurs et administratrices système doivent effectuer des tâches de configuration supplémentaires avant que les collaborateurs et collaboratrices ne puissent modifier ou créer des [!DNL Brands]. Les administrateurs et administratrices système Adobe effectuent ces tâches dans Adobe Admin Console :
-
-* Créez un nouveau groupe d’utilisateurs et d’utilisatrices qui comprend les personnes qui doivent modifier et créer des droits d’accès de [!DNL Brands].
-
-* Créez un projet dans l’Adobe Developer Console.
-
-Voir [Attribuer des autorisations de marque](configure-brand-permissions.md).
+Grâce au contrôle d’accès basé sur un projet, les responsables système peuvent créer et publier des directives de marque dans n’importe quel projet auquel ils ont accès. Les utilisateurs peuvent voir les marques publiées dans les projets auxquels ils sont invités. L’ancienne procédure de configuration distincte des autorisations de marque n’est pas requise pour ce modèle. Voir [Marques](/help/user-guide/guidelines/brands.md).
 
 ### Étape 3 : charger les modèles
 
@@ -100,7 +98,7 @@ Voir [Utiliser des modèles](/help/user-guide/templates/use-templates.md).
 
 ### Étape 4 : charger des ressources approuvées
 
-Les ressources approuvées dans [!DNL Content] sont disponibles pour tous les éditeurs et éditrices GenStudio for Performance Marketing. Vous pouvez remplir [!DNL Content] avec des ressources que les éditeurs et éditrices de contenu pourront utiliser pour créer de nouvelles expériences ou de nouvelles ressources.
+Renseignez [!DNL Content] avec des ressources approuvées que les éditeurs de contenu pourront utiliser pour créer de nouvelles expériences ou ressources. Dans les organisations dont le contrôle d’accès basé sur un projet est activé, vérifiez l’accès aux projets et aux éléments avant de supposer qu’un autre éditeur peut utiliser une ressource.
 
 Voir [Charger des ressources approuvées](/help/user-guide/content/manage-assets.md).
 

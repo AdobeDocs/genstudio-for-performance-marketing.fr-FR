@@ -43,14 +43,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '1002'
-ht-degree: 100%
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
+workflow-type: tm+mt
+source-wordcount: '1061'
+ht-degree: 94%
 ---
 # Adobe GenStudio for Performance Marketing Insights
 
 Adobe GenStudio for Performance Marketing [!DNL Insights] fournit des analyses avancées et des informations sur les performances du contenu qui peuvent vous aider à prendre des décisions fondées sur des données.
+
+Si le contrôle d’accès basé sur un projet est activé, sélectionnez le projet dont vous souhaitez explorer les performances. Dans les vues de la portée du projet, utilisez les comptes connectés affectés à ce projet ou disponibles dans [!DNL GenStudio for Performance Marketing]. Vérifiez les filtres de rapport et les périodes. Les affectations de compte connecté s’appliquent à la fois à Insights et à Activer. La disponibilité des vues peut varier en fonction de l’expérience activée de votre entreprise. Voir [Comptes connectés dans plusieurs projets](/help/user-guide/work-with-projects.md#connected-accounts-across-projects).
 
 Dans le tableau de bord [!DNL Insights], vous pouvez effectuer les actions suivantes :
 
@@ -110,11 +112,11 @@ Les éléments [!UICONTROL Publicités], [!UICONTROL Média] et [!UICONTROL Attr
 
 ### Campagnes
 
-La vue [[!DNL Insights] _[!UICONTROL Campagnes ]_](campaigns.md) est la vue par défaut et affiche une liste des détails des campagnes actives, tels que les objectifs, le budget, la date de lancement et l’activité. Veillez à [connecter un compte de canal](/help/user-guide/connectors/connect-channel.md) afin que GenStudio for Performance Marketing commence à recevoir vos données statistiques.
+La vue [[!DNL Insights] _[!UICONTROL Campagnes &#x200B;]_](campaigns.md) est la vue par défaut et affiche une liste des détails des campagnes actives, tels que les objectifs, le budget, la date de lancement et l’activité. Veillez à [connecter un compte de canal](/help/user-guide/connectors/connect-channel.md) afin que GenStudio for Performance Marketing commence à recevoir vos données statistiques.
 
 ### Expériences publiées
 
-La vue [[!DNL Insights] _[!UICONTROL Détails des expériences publiées ]_](published-experiences.md) se concentre sur l’évaluation de l’efficacité d’une expérience. La vue [!UICONTROL Expériences publiées] vous permet d’analyser les mesures d’une expérience en fonction de son emplacement sur une période spécifiée. En cliquant sur un_[!UICONTROL  nom de l’expérience ]_, vous pouvez afficher les mesures de performance de l’expérience, les performances par placement et les attributs.
+La vue [[!DNL Insights] _[!UICONTROL Détails des expériences publiées &#x200B;]_](published-experiences.md) se concentre sur l’évaluation de l’efficacité d’une expérience. La vue [!UICONTROL Expériences publiées] vous permet d’analyser les mesures d’une expérience en fonction de son emplacement sur une période spécifiée. En cliquant sur un&#x200B;_[!UICONTROL &#x200B; nom de l’expérience &#x200B;]_, vous pouvez afficher les mesures de performance de l’expérience, les performances par placement et les attributs.
 
 ### Média
 

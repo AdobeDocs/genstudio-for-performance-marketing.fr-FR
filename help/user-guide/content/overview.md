@@ -29,70 +29,125 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
-workflow-type: ht
-source-wordcount: '414'
-ht-degree: 100%
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
+workflow-type: tm+mt
+source-wordcount: '456'
+ht-degree: 90%
 ---
 # Adobe GenStudio for Performance Marketing [!DNL Content]
 
 GenStudio for Performance Marketing [!DNL Content] fournit un emplacement central pour stocker, rechercher et partager les ressources, expériences et modèles approuvés pour la marque. Vous pouvez modifier et remixer le contenu, obtenir des informations sur l’utilisation et le sentiment du contenu, et actualiser et réutiliser les ressources existantes à l’aide de l’IA générative.
 
+Si le contrôle d’accès basé sur un projet est activé, vérifiez le [projet actif](/help/user-guide/work-with-projects.md) avant de parcourir ou de gérer le contenu de la portée du projet. L’appartenance à un projet ne vous donne pas automatiquement accès à chaque élément ou autorisation pour chaque tâche. Vérifiez l’accès à l’élément si le contenu attendu n’est pas disponible.
+
 ## Scénarios d’utilisation d’[!DNL Content]
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md#search">
-         <img alt="loupe" src="../../assets/icons/icon-search.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md#search-content">
-         <strong>Rechercher du contenu</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md">
-         <img alt="images avec un signe plus" src="../../assets/icons/icon-addContent.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md">
-         <strong>Ajouter des ressources</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/asset-details.md#edit-in-express">
-         <img alt="Modifier dans Adobe Express" src="../../assets/icons/icon-editExpress.png">
-      </a>
-      <p>
-         <a href="../content/asset-details.md#edit-in-express">
-         <strong>Modifier des ressources dans Adobe Express</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/customize-template.md">
-         <img alt="éclair affiché sur la ressource" src="../../assets/icons/icon-template.png">
-      </a>
-      <p>
-         <a href="../templates/customize-template.md">
-         <strong>Personnaliser un modèle</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/use-templates.md">
-         <img alt="éclair sur la ressource avec un signe plus" src="../../assets/icons/icon-addTemplate.png">
-      </a>
-      <p>
-         <a href="../templates/use-templates.md#upload-a-template">
-         <strong>Charger un modèle</strong>
-         </a>
-      </p>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md#search">
+
+         <img alt="loupe" src="../../assets/icons/icon-search.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md#search-content">
+
+         <strong>Rechercher du contenu</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md">
+
+         <img alt="images avec un signe plus" src="../../assets/icons/icon-addContent.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md">
+
+         <strong>Ajouter des ressources</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/asset-details.md#edit-in-express">
+
+         <img alt="Modifier dans Adobe Express" src="../../assets/icons/icon-editExpress.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/asset-details.md#edit-in-express">
+
+         <strong>Modifier des ressources dans Adobe Express</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/customize-template.md">
+
+         <img alt="éclair affiché sur la ressource" src="../../assets/icons/icon-template.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/customize-template.md">
+
+         <strong>Personnaliser un modèle</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/use-templates.md">
+
+         <img alt="éclair sur la ressource avec un signe plus" src="../../assets/icons/icon-addTemplate.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/use-templates.md#upload-a-template">
+
+         <strong>Charger un modèle</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+</tr>
+
 </table>
 
 ## Fonctionnalités [!DNL Content]

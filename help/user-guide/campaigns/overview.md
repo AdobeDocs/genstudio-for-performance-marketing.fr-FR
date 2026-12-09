@@ -38,16 +38,16 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 386
-ht-degree: 100%
-
+source-wordcount: '425'
+ht-degree: 88%
 ---
-
 # Adobe GenStudio for Performance Marketing Campaigns
 
 GenStudio for Performance Marketing [!DNL Campaigns] accélère le développement et le déploiement d’initiatives marketing ou de _campagnes_. Les composants [!DNL Campaigns] comprennent les ressources et les expériences qui se prêtent à la création, à l’approbation et à la gestion par les workflows générés par l’IA de GenStudio for Performance Marketing, y compris les images et le texte conformes à la marque.
+
+Si le contrôle d’accès basé sur un projet est activé, [sélectionnez le projet prévu](/help/user-guide/work-with-projects.md) avant d’utiliser les campagnes de la portée du projet et leurs ressources. Pendant la migration, demandez à votre administrateur de vérifier les marques, produits, personnages et expériences liés à la campagne avant de les réorganiser.
 
 Le workflow [!DNL Campaigns] offre les avantages suivants :
 
@@ -55,7 +55,7 @@ Le workflow [!DNL Campaigns] offre les avantages suivants :
 
 * Coordination de toutes les ressources et de toutes les expériences créées ou importées dans GenStudio for Performance Marketing
 
-* Vue centralisée de toutes les campagnes de votre organisation à partir de la vue chronologique [!DNL Campaigns]
+* Vue centralisée des campagnes disponibles dans la vue chronologique [!DNL Campaigns]
 
 ## Cas d’utilisation de Campaigns
 

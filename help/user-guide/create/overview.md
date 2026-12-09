@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 90%
-
+source-wordcount: '985'
+ht-degree: 78%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 GenStudio for Performance Marketing [!DNL Create] tire parti de la puissance d’Adobe GenAI pour permettre aux spécialistes du marketing et aux équipes distribuées de créer des expériences de marque performantes.
 
+Si le contrôle d’accès basé sur un projet est activé, [sélectionnez le projet](/help/user-guide/work-with-projects.md) avant de choisir des ressources et de générer du contenu. Les brouillons existants de la zone de travail Adobe Express sont conservés pendant la migration du stockage. Les brouillons d’expériences existants créés avec des modèles HTML ne sont pas conservés et ne sont plus disponibles après la migration du stockage. Pour reprendre un brouillon affecté dans la zone de travail d’Adobe Express, utilisez son projet associé. Pour un brouillon conservé intitulé [!UICONTROL Non affecté], voir [Affecter un brouillon existant à un projet](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project).
+
 ![Créer un accueil](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-La page d’accueil [!DNL Create] est organisée en sections de canal (_Médias propriétaires_, _Médias payants_ et _Contenu_, ainsi qu’en une section _Récents_ qui affiche tous vos brouillons récents et le contenu publié. Chaque section de canal permet la création de contenu pour cet ensemble spécifique de canaux. Par exemple, accédez à la section _points d’exposition possédés par la marque_ pour commencer à créer un e-mail ou une bannière.
+La page d’accueil [!DNL Create] est organisée en sections de canal—_Médias détenus_, _Médias payants_ et _Contenu_—et une section _Récents_ pour les brouillons récents et le contenu publié disponible. Chaque section de canal permet la création de contenu pour cet ensemble spécifique de canaux. Par exemple, accédez à la section _points d’exposition possédés par la marque_ pour commencer à créer un e-mail ou une bannière.
 
 Avec [!DNL Create], vous pouvez générer du contenu pour les canaux suivants :
 
@@ -158,7 +158,7 @@ Les éditeurs et les gestionnaires de système ont un accès complet à [!DNL Cr
 
          <a href="/help/user-guide/create/create-display-ad.md">
 
-         <strong>Créer une expérience d’affichage publicitaire</strong>
+         <strong>Créer une expérience de publicité display</strong>
 
          </a>
 
