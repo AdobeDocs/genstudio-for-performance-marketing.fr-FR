@@ -45,26 +45,28 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '732'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # Détails des ressources
 
 Adobe GenStudio for Performance Marketing stocke le contenu approuvé avec des métadonnées riches pour le suivi de la capacité de découverte et des performances.
 
-Chaque ressource (y compris les expériences et les modèles) est associée à des _détails_ (métadonnées) qui permettent d’identifier, de suivre, d’utiliser et d’apprendre des performances du contenu.
+Chaque ressource (y compris les expériences et les modèles) est associée à _détails_ (métadonnées) qui permettent d’identifier, de suivre, d’utiliser et d’apprendre des performances du contenu.
 
-**Pour afficher les détails d’une ressource** :
+Si le contrôle d’accès basé sur un projet est activé, vérifiez le [projet actif](/help/user-guide/work-with-projects.md) et votre accès à l’élément avant de modifier ses métadonnées modifiables. Un contenu manquant peut indiquer un problème de contexte de projet ou d’accès, et non des métadonnées manquantes.
+
+**Pour afficher les détails de la ressource** :
 
 1. Dans _[!DNL Content]_, sélectionnez une ressource, une expérience ou un modèle. Cliquer sur une ressource ouvre une vue ciblée de la ressource.
 
-1. Dans la vue de la ressource, passez en revue la section _[!UICONTROL Détails]_ à droite.
+1. Dans la vue des ressources, passez en revue la section _[!UICONTROL Détails]_ à droite.
 
-1. Si la section _[!UICONTROL Détails]_ n’est pas visible, cliquez sur l’icône **[!UICONTROL Informations]** (i).
+1. Si la section _[!UICONTROL Détails]_ n&#39;est pas visible, cliquez sur l&#39;icône **[!UICONTROL Informations]** (i).
 
-Les détails de la ressource incluent les métadonnées appliquées pendant le processus de création ou de chargement. Les types de métadonnées des ressources incluent les [métadonnées système](#system-metadata) et [métadonnées définies par l’utilisateur](#user-defined-metadata).
+Les détails de la ressource incluent les métadonnées appliquées pendant le processus de création ou de chargement. Les types de métadonnées des ressources incluent [les métadonnées système](#system-metadata) et [les métadonnées définies par l’utilisateur](#user-defined-metadata).
 
 La ressource d’image suivante contient des métadonnées système décrivant le type, la taille et d’autres caractéristiques du fichier, un mot-clé défini par l’utilisateur, ainsi que plusieurs attributs et couleurs détectés par l’IA.
 
@@ -72,7 +74,7 @@ La ressource d’image suivante contient des métadonnées système décrivant l
 
 >[!NOTE]
 >
->Assets à partir des référentiels AEM affiche des métadonnées différentes. Voir [Configurer la visibilité des ressources](connect-aem-repo.md#step-4-configure-asset-visibility) pour savoir comment configurer les détails d’une ressource [!DNL AEM Assets Content Hub].
+>Assets à partir des référentiels AEM affiche des métadonnées différentes. Voir [Configurer la visibilité des ressources](connect-aem-repo.md#step-4-configure-asset-visibility) pour savoir comment configurer les détails de la ressource [!DNL AEM Assets Content Hub].
 
 ## Métadonnées système
 
@@ -92,17 +94,17 @@ Les informations utilisées pour générer une nouvelle ressource ou expérience
 
 Les métadonnées définies par l’utilisateur ajoutent un contexte marketing au contenu de la ressource, ce qui permet aux spécialistes marketing de comprendre comment utiliser la ressource et interagir avec elle.
 
-Lorsque vous [chargez une ressource](/help/user-guide/content/manage-assets.md#add-assets) vous pouvez définir un ensemble de détails de ressource facultatifs qui existent dans GenStudio for Performance Marketing sous forme de métadonnées. L’ajout de détails supplémentaires peut améliorer l’identification des ressources dans les recherches et le filtrage.
+Lorsque vous [chargez une ressource](/help/user-guide/content/manage-assets.md#add-assets), vous pouvez définir un ensemble de détails de ressource facultatifs qui existent dans GenStudio for Performance Marketing sous forme de métadonnées. L’ajout de détails supplémentaires peut améliorer l’identification des ressources dans les recherches et le filtrage.
 
-**Pour modifier les métadonnées définies par l’utilisateur** :
+**Pour modifier les métadonnées définies par l&#39;utilisateur** :
 
 1. Dans _[!DNL Content]_, sélectionnez une ressource, une expérience ou un modèle. Cliquer sur une ressource ouvre une vue ciblée de la ressource.
 
-1. Dans la vue de la ressource, passez en revue la section _[!UICONTROL Détails]_ à droite.
+1. Dans la vue des ressources, passez en revue la section _[!UICONTROL Détails]_ à droite.
 
-1. Cliquez sur **[!UICONTROL Modifier les détails]** (crayon) pour modifier les métadonnées d’une ressource, d’une expérience ou d’un modèle.
+1. Cliquez sur **[!UICONTROL Modifier les détails]** (crayon) pour modifier les métadonnées de la ressource, de l’expérience ou du modèle.
 
-   Plus vous fournissez de détails, plus vous bénéficiez des fonctionnalités robustes de GenStudio for Performance Marketing. Sélectionnez un ou plusieurs détails dans la liste, ou saisissez-en un nouveau le cas échéant, par exemple avec des mots-clés. Chaque détail que vous ajoutez apparaît sous la liste. Cliquez sur **`x`** pour supprimer un détail.
+   Plus vous fournissez de détails, plus vous bénéficiez des fonctionnalités robustes de GenStudio for Performance Marketing. Select un ou plusieurs détails de la liste, ou saisissez-en un nouveau le cas échéant, par exemple avec des mots-clés. Chaque détail que vous ajoutez apparaît sous la liste. Cliquez sur **`x`** pour supprimer un détail.
 
 ### Détails des métadonnées
 
@@ -111,12 +113,12 @@ Le tableau suivant détaille les métadonnées (détails de la ressource) que vo
 | champ | Description |
 | -------------- | ----------- |
 | Titre | Nom de la ressource ; le titre par défaut peut être le nom de fichier original |
-| [!DNL Campaigns] | [[!DNL Campaigns]](/help/user-guide/campaigns/overview.md) inclure du contenu promotionnel avec un message cohérent dans le but d’atteindre un objectif commercial<br>cliquer sur un lien de campagne vous conduit à la page d’aperçu de la campagne |
-| [!DNL Brands] | [[!DNL Brands]](/help/user-guide/guidelines/brands.md) ajoutée à GenStudio for Performance Marketing et publiée pour utilisation |
-| [!DNL Products] | [[!DNL Products]](/help/user-guide/guidelines/products.md) ajoutée à GenStudio for Performance Marketing pour utilisation |
-| [!DNL Personas] | [[!DNL Personas]](/help/user-guide/guidelines/personas.md) ajoutée à GenStudio for Performance Marketing pour utilisation |
+| [!DNL Campaigns] | [[!DNL Campaigns]](/help/user-guide/campaigns/overview.md) inclure du contenu promotionnel avec une messagerie cohérente dans le but d’atteindre un objectif commercial<br>Cliquer sur un lien de campagne vous conduit à la page d’aperçu de la campagne |
+| [!DNL Brands] | [[!DNL Brands]](/help/user-guide/guidelines/brands.md) ajouté à GenStudio for Performance Marketing et publié pour utilisation |
+| [!DNL Products] | [[!DNL Products]](/help/user-guide/guidelines/products.md) ajouté à GenStudio for Performance Marketing pour utilisation |
+| [!DNL Personas] | [[!DNL Personas]](/help/user-guide/guidelines/personas.md) ajouté à GenStudio for Performance Marketing pour utilisation |
 | Canaux | Plateformes de distribution de certains types de contenu, tels que les e-mails, les bannières et les publicités display |
-| [!UICONTROL Période] | Période pour laquelle la ressource est utilisée, telle que trimestre, saison, année, etc. Exemple : `Winter 2023` |
+| [!UICONTROL Échéancier] | Période pour laquelle la ressource est utilisée, telle que trimestre, saison, année, etc. Exemple : `Winter 2023` |
 | Région | Régions pour lesquelles la ressource est utilisée. Exemples : `North America`, `APAC`, `Italy` |
 | Langue | Langues pour lesquelles la ressource est utilisée. Exemple : `Spanish` |
 | Mots-clés | Les mots-clés définis par l’utilisateur sont utilisés pour identifier plus précisément les caractéristiques et l’objectif des ressources |
@@ -127,12 +129,12 @@ Le tableau suivant détaille les métadonnées (détails de la ressource) que vo
 
 ## Contexte génératif
 
-La section [!UICONTROL Contexte génératif] indique quelles informations ont été utilisées pour générer l’expérience, telles que les `Prompt` utilisées pendant le processus de [!DNL Create]. Cette insight peut vous aider à créer des variantes encore plus performantes.
+La section [!UICONTROL Contexte génératif] indique les informations utilisées pour générer l’expérience, telles que le `Prompt` utilisé pendant le processus [!DNL Create]. Cette insight peut vous aider à créer des variantes encore plus performantes.
 
 Ces informations peuvent inclure :
 
-- `Brand`, `Product` et `Persona` paramètres sélectionnés lors du processus de [!DNL Create]
-- `Subject line` et `Preheader` pour les expériences d’e-mail
+- Paramètres `Brand`, `Product` et `Persona` sélectionnés pendant le processus [!DNL Create]
+- `Subject line` et `Preheader` pour les expériences e-mail
 - `Headline` et `Body` pour les publicités Meta
 
 ## Historique
