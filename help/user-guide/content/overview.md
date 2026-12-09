@@ -42,59 +42,112 @@ Si le contrôle d’accès basé sur un projet est activé, vérifiez le [projet
 
 ## Scénarios d’utilisation d’[!DNL Content]
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md#search">
-         <img alt="loupe" src="../../assets/icons/icon-search.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md#search-content">
-         <strong>Rechercher du contenu</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/manage-assets.md">
-         <img alt="images avec un signe plus" src="../../assets/icons/icon-addContent.png">
-      </a>
-      <p>
-         <a href="../content/manage-assets.md">
-         <strong>Ajouter des ressources</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../content/asset-details.md#edit-in-express">
-         <img alt="Modifier dans Adobe Express" src="../../assets/icons/icon-editExpress.png">
-      </a>
-      <p>
-         <a href="../content/asset-details.md#edit-in-express">
-         <strong>Modifier des ressources dans Adobe Express</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/customize-template.md">
-         <img alt="éclair affiché sur la ressource" src="../../assets/icons/icon-template.png">
-      </a>
-      <p>
-         <a href="../templates/customize-template.md">
-         <strong>Personnaliser un modèle</strong>
-         </a>
-      </p>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="../templates/use-templates.md">
-         <img alt="éclair sur la ressource avec un signe plus" src="../../assets/icons/icon-addTemplate.png">
-      </a>
-      <p>
-         <a href="../templates/use-templates.md#upload-a-template">
-         <strong>Charger un modèle</strong>
-         </a>
-      </p>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md#search">
+
+         <img alt="loupe" src="../../assets/icons/icon-search.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md#search-content">
+
+         <strong>Rechercher du contenu</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/manage-assets.md">
+
+         <img alt="images avec un signe plus" src="../../assets/icons/icon-addContent.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/manage-assets.md">
+
+         <strong>Ajouter des ressources</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../content/asset-details.md#edit-in-express">
+
+         <img alt="Modifier dans Adobe Express" src="../../assets/icons/icon-editExpress.png">
+
+      </a>
+
+      <p>
+
+         <a href="../content/asset-details.md#edit-in-express">
+
+         <strong>Modifier des ressources dans Adobe Express</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/customize-template.md">
+
+         <img alt="éclair affiché sur la ressource" src="../../assets/icons/icon-template.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/customize-template.md">
+
+         <strong>Personnaliser un modèle</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="../templates/use-templates.md">
+
+         <img alt="éclair sur la ressource avec un signe plus" src="../../assets/icons/icon-addTemplate.png">
+
+      </a>
+
+      <p>
+
+         <a href="../templates/use-templates.md#upload-a-template">
+
+         <strong>Charger un modèle</strong>
+
+         </a>
+
+      </p>
+
+   </td>
+
+</tr>
+
 </table>
 
 ## Fonctionnalités [!DNL Content]

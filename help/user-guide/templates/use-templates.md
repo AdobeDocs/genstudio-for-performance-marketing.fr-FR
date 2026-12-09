@@ -92,7 +92,7 @@ Vous [personnalisez votre modèle](customize-template.md) pour l’utiliser dans
 
 ## Gérer les modèles
 
-La galerie _[!DNL Templates]_affiche votre inventaire de modèles personnalisés pour la génération d’expériences dans GenStudio for Performance Marketing.
+La galerie _[!DNL Templates]_&#x200B;affiche votre inventaire de modèles personnalisés pour la génération d’expériences dans GenStudio for Performance Marketing.
 
 ### Rechercher des modèles
 
@@ -115,7 +115,7 @@ Avant de charger un modèle, assurez-vous qu’il est entièrement préparé et 
 
 **Pour ajouter un modèle** :
 
-1. Dans _[!DNL Content]_, sélectionnez la section **[!UICONTROL Modèles HTML]**dans la barre supérieure.
+1. Dans _[!DNL Content]_, sélectionnez la section **[!UICONTROL Modèles HTML]**&#x200B;dans la barre supérieure.
 
 1. Cliquez sur **[!UICONTROL + Ajouter un modèle]**.
 

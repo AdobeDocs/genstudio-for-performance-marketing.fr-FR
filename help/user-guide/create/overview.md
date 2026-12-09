@@ -82,69 +82,132 @@ Les éditeurs et les gestionnaires de système ont un accès complet à [!DNL Cr
 
 ## Scénarios d’utilisation de [!DNL Create]
 
-<table style="table-layout:fixed">
-<tr style="border: 0;">
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-email-experience.md">
-      <img alt="Créer du contenu" src="../../assets/icons/icon-create.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-email-experience.md">
-         <strong>Créer une expérience d’e-mail</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-meta-ad.md">
-      <img alt="Création d’une expérience publicitaire Meta" src="../../assets/icons/icon-addContent.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-meta-ad.md">
-         <strong>Création d’une expérience publicitaire Meta</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-linkedin.md">
-      <img alt="Création d’une expérience publicitaire LinkedIn" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-linkedin.md">
-         <strong>Créer une expérience publicitaire LinkedIn</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-display-ad.md">
-      <img alt="Créer une expérience d’affichage publicitaire" src="../../assets/icons/icon-addTemplate.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-display-ad.md">
-         <strong>Créer une expérience de publicité display</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/create-banner-experience.md">
-      <img alt="Créer une expérience de bannière" src="../../assets/icons/icon-search.png" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/create-banner-experience.md">
-         <strong>Créer une expérience de bannière</strong>
-         </a>
-      </div>
-   </td>
-   <td align="center" valign="top" width="100">
-      <a href="/help/user-guide/create/generate-assets.md">
-      <img alt="Créer des images" src="../../assets/icons/icon-asset.svg" width="35">
-      </a>
-      <div>
-         <a href="/help/user-guide/create/generate-assets.md">
-         <strong>Générer des images</strong>
-         </a>
-      </div>
-   </td>
-</tr>
+<table style="table-layout:fixed">
+
+<tr style="border: 0;">
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-email-experience.md">
+
+      <img alt="Créer du contenu" src="../../assets/icons/icon-create.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-email-experience.md">
+
+         <strong>Créer une expérience d’e-mail</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-meta-ad.md">
+
+      <img alt="Création d’une expérience publicitaire Meta" src="../../assets/icons/icon-addContent.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-meta-ad.md">
+
+         <strong>Création d’une expérience publicitaire Meta</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-linkedin.md">
+
+      <img alt="Création d’une expérience publicitaire LinkedIn" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-linkedin.md">
+
+         <strong>Créer une expérience publicitaire LinkedIn</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-display-ad.md">
+
+      <img alt="Créer une expérience d’affichage publicitaire" src="../../assets/icons/icon-addTemplate.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-display-ad.md">
+
+         <strong>Créer une expérience de publicité display</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/create-banner-experience.md">
+
+      <img alt="Créer une expérience de bannière" src="../../assets/icons/icon-search.png" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/create-banner-experience.md">
+
+         <strong>Créer une expérience de bannière</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+   <td align="center" valign="top" width="100">
+
+      <a href="/help/user-guide/create/generate-assets.md">
+
+      <img alt="Créer des images" src="../../assets/icons/icon-asset.svg" width="35">
+
+      </a>
+
+      <div>
+
+         <a href="/help/user-guide/create/generate-assets.md">
+
+         <strong>Générer des images</strong>
+
+         </a>
+
+      </div>
+
+   </td>
+
+</tr>
+
 </table>
 
 GenStudio for Performance Marketing permet aux marketeurs de **créer du contenu marketing**. Dans ce cas d’utilisation, utilisez les [directives](/help/user-guide/guidelines/overview.md) définies et des images d’inspiration pour guider la création de contenu aligné sur la marque.
@@ -175,7 +238,7 @@ Pour créer du contenu généré par l’IA, saisissez une [invite descriptive](
 
 ### Vérifications de contenu
 
-GenStudio for Performance Marketing effectue des [vérifications de contenu](/help/user-guide/guidelines/brand-validation.md#content-check-panel) par rapport aux [directives de la marque](/help/user-guide/guidelines/brands.md), aux directives de la plateforme et aux [normes d’accessibilité](/help/user-guide/guidelines/overview.md#compliance) sur chaque variante afin de s’assurer qu’elle répond aux normes les plus strictes en matière de [!DNL Brand], de plateforme et d’accessibilité. Les informations de [vérification du contenu ](/help/user-guide/guidelines/brand-validation.md#content-check-summary) sont disponibles pour tout contenu généré, indiquant sa conformité aux vérifications de contenu complètes et la cohérence entre le texte et les images. Vous pouvez utiliser ces informations pour réviser ou améliorer votre expérience afin de mieux l’aligner sur votre marque.
+GenStudio for Performance Marketing effectue des [vérifications de contenu](/help/user-guide/guidelines/brand-validation.md#content-check-panel) par rapport aux [directives de la marque](/help/user-guide/guidelines/brands.md), aux directives de la plateforme et aux [normes d’accessibilité](/help/user-guide/guidelines/overview.md#compliance) sur chaque variante afin de s’assurer qu’elle répond aux normes les plus strictes en matière de [!DNL Brand], de plateforme et d’accessibilité. Les informations de [vérification du contenu &#x200B;](/help/user-guide/guidelines/brand-validation.md#content-check-summary) sont disponibles pour tout contenu généré, indiquant sa conformité aux vérifications de contenu complètes et la cohérence entre le texte et les images. Vous pouvez utiliser ces informations pour réviser ou améliorer votre expérience afin de mieux l’aligner sur votre marque.
 
 ### Révisions et approbations
 
@@ -193,7 +256,7 @@ Cliquez sur l’icône en forme de galerie (grille) pour afficher les éléments
 
 ### Traduire et localiser
 
-Vous pouvez traduire des expériences de média acheté et d’e-mail approuvées dans plusieurs langues à partir de la page de destination [!DNL Create] ou de [!DNL Content]. Voir [ Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md).
+Vous pouvez traduire des expériences de média acheté et d’e-mail approuvées dans plusieurs langues à partir de la page de destination [!DNL Create] ou de [!DNL Content]. Voir [&#x200B; Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md).
 
 ### Édition collaborative
 

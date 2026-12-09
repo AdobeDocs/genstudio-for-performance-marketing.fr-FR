@@ -112,11 +112,11 @@ Les éléments [!UICONTROL Publicités], [!UICONTROL Média] et [!UICONTROL Attr
 
 ### Campagnes
 
-La vue [[!DNL Insights] _[!UICONTROL Campagnes ]_](campaigns.md) est la vue par défaut et affiche une liste des détails des campagnes actives, tels que les objectifs, le budget, la date de lancement et l’activité. Veillez à [connecter un compte de canal](/help/user-guide/connectors/connect-channel.md) afin que GenStudio for Performance Marketing commence à recevoir vos données statistiques.
+La vue [[!DNL Insights] _[!UICONTROL Campagnes &#x200B;]_](campaigns.md) est la vue par défaut et affiche une liste des détails des campagnes actives, tels que les objectifs, le budget, la date de lancement et l’activité. Veillez à [connecter un compte de canal](/help/user-guide/connectors/connect-channel.md) afin que GenStudio for Performance Marketing commence à recevoir vos données statistiques.
 
 ### Expériences publiées
 
-La vue [[!DNL Insights] _[!UICONTROL Détails des expériences publiées ]_](published-experiences.md) se concentre sur l’évaluation de l’efficacité d’une expérience. La vue [!UICONTROL Expériences publiées] vous permet d’analyser les mesures d’une expérience en fonction de son emplacement sur une période spécifiée. En cliquant sur un_[!UICONTROL  nom de l’expérience ]_, vous pouvez afficher les mesures de performance de l’expérience, les performances par placement et les attributs.
+La vue [[!DNL Insights] _[!UICONTROL Détails des expériences publiées &#x200B;]_](published-experiences.md) se concentre sur l’évaluation de l’efficacité d’une expérience. La vue [!UICONTROL Expériences publiées] vous permet d’analyser les mesures d’une expérience en fonction de son emplacement sur une période spécifiée. En cliquant sur un&#x200B;_[!UICONTROL &#x200B; nom de l’expérience &#x200B;]_, vous pouvez afficher les mesures de performance de l’expérience, les performances par placement et les attributs.
 
 ### Média
 

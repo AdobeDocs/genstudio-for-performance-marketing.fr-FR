@@ -172,7 +172,7 @@ Lors de l’ajout de ressources à [!DNL Content], elles sont stockées par déf
 
 ## Traduire les expériences
 
-Vous pouvez traduire une expérience approuvée dans une ou plusieurs langues à partir de la galerie _[!UICONTROL Expériences]_ ou d’une vue détaillée de l’expérience. Voir [ Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md#translate-from-content).
+Vous pouvez traduire une expérience approuvée dans une ou plusieurs langues à partir de la galerie _[!UICONTROL Expériences]_ ou d’une vue détaillée de l’expérience. Voir [&#x200B; Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md#translate-from-content).
 
 ## Exporter des expériences
 

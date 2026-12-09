@@ -115,7 +115,7 @@ Vous pouvez ajouter manuellement des détails sur la marque, au lieu de charger 
    - _Quand utiliser cette marque_ : cliquez sur **[!UICONTROL Ajouter]** (ou cliquez dans le champ de texte pour modifier le texte existant) et saisissez un aperçu et des informations d’utilisation sur la marque. Cliquez sur **[!UICONTROL Enregistrer les modifications]**.
    - [_[!DNL Brand] instructions relatives à la voix _](brands.md#brand-voice-guidelines): ajoutez des informations applicables dans chaque champ d’instructions.
 
-     ![Ajouter [!DNL Brand] instructions vocales ](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
+     ![Ajouter [!DNL Brand] instructions vocales &#x200B;](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
 
    - [_Instructions relatives à l’image_](brands.md#image-guidelines) : cliquez sur **[!UICONTROL Ajouter une catégorie]** pour ajouter des catégories d’instructions telles que « Instructions générales relatives à l’art » ou « Photographie de produit ». Renseignez les directives dans chaque catégorie ajoutée.
    - [_Instructions relatives aux canaux_](brands.md#channel-guidelines) : cliquez sur chaque canal disponible et ajoutez les instructions appropriées.
@@ -286,7 +286,7 @@ Vous pouvez ajouter manuellement des détails de persona, au lieu de charger des
 
 ### Gérer les [!DNL Personas]
 
-Dans la page d&#39;accueil _[!DNL Personas]_, vous pouvez **ouvrir un[!DNL Persona]**déjà créé pour le modifier ou le réviser, ou **supprimer un persona**de la liste :
+Dans la page d&#39;accueil _[!DNL Personas]_, vous pouvez **ouvrir un[!DNL Persona]**&#x200B;déjà créé pour le modifier ou le réviser, ou **supprimer un persona**&#x200B;de la liste :
 
 - Select **[!UICONTROL Ouvrez]** à partir du menu d’actions [!DNL Personas] pour vérifier un persona existant.
 - Select **[!UICONTROL Supprimer]** du menu d’actions [!DNL Personas] pour **Supprimer** une personne.
@@ -370,7 +370,7 @@ Vous pouvez ajouter manuellement des détails de produit, au lieu de charger des
 
 ### Gérer les [!DNL Products]
 
-Dans l’accueil _[!DNL Products]_, vous pouvez **ouvrir un[!DNL Product]**déjà créé pour le modifier ou le réviser, ou **supprimer un produit**de la liste :
+Dans l’accueil _[!DNL Products]_, vous pouvez **ouvrir un[!DNL Product]**&#x200B;déjà créé pour le modifier ou le réviser, ou **supprimer un produit**&#x200B;de la liste :
 
 - Select **[!UICONTROL Ouvrez]** à partir du menu d’actions [!DNL Products] pour vérifier un produit existant.
 - Select **[!UICONTROL Supprimer]** du menu d’actions [!DNL Products] vers **Supprimer** un produit.
@@ -380,11 +380,11 @@ Dans l’accueil _[!DNL Products]_, vous pouvez **ouvrir un[!DNL Product]**déj�
 
 >[!NOTE]
 >
->La fonctionnalité [!DNL Audiences] nécessite l’intégration de l’équipe Adobe pour apparaître dans GenStudio. Si _[!DNL Audiences]_n’apparaît pas dans les paramètres du modèle, contactez votre représentant Adobe.
+>La fonctionnalité [!DNL Audiences] nécessite l’intégration de l’équipe Adobe pour apparaître dans GenStudio. Si _[!DNL Audiences]_&#x200B;n’apparaît pas dans les paramètres du modèle, contactez votre représentant Adobe.
 
 [!DNL Audiences] fournit des segments de clients ciblés à partir d’Adobe Real-Time Customer Data Platform (RTCDP), apportant des données de ciblage précises dans votre workflow de génération de contenu. GenStudio for Performance Marketing exploite les définitions d’audience pour vous aider à créer du contenu marketing personnalisé aligné sur des segments de clientèle spécifiques.
 
-[!DNL Audiences] apparaît sous forme de liste déroulante dans le volet des paramètres, dans [le workflow _[!DNL Create]_](../create/overview.md#templates)._[!DNL Audiences]_ peut ajouter de la spécificité à _[!DNL Personas]_lorsque les deux directives sont utilisées, mais peut également être utilisé efficacement indépendamment.
+[!DNL Audiences] apparaît sous forme de liste déroulante dans le volet des paramètres, dans [le workflow _[!DNL Create]_](../create/overview.md#templates)._[!DNL Audiences]_ peut ajouter de la spécificité à _[!DNL Personas]_&#x200B;lorsque les deux directives sont utilisées, mais peut également être utilisé efficacement indépendamment.
 
 Lors de l’intégration, les définitions d’audience sont importées et transformées dans un format compatible avec GenStudio. Ce processus prend généralement quelques jours. Contactez votre équipe Adobe pour le lancer.
 
@@ -392,11 +392,11 @@ Lors de l’intégration, les définitions d’audience sont importées et trans
 
 - Accès de l’organisation à Adobe Real-Time Customer Data Platform
 - Audiences existantes déjà configurées dans les sandbox RTCDP
-- L&#39;intégration _[!DNL Audience]_nécessite un processus d&#39;intégration manuel par l&#39;équipe d&#39;Adobe
+- L&#39;intégration _[!DNL Audience]_&#x200B;nécessite un processus d&#39;intégration manuel par l&#39;équipe d&#39;Adobe
 
 **Pour sélectionner une audience** :
 
-1. Dans [le _[!DNL Create]_workflow](../create/overview.md#templates), sélectionnez un modèle et cliquez sur le bouton **[!UICONTROL Utiliser]**pour ouvrir le brouillon.
+1. Dans [le _[!DNL Create]_&#x200B;workflow](../create/overview.md#templates), sélectionnez un modèle et cliquez sur le bouton **[!UICONTROL Utiliser]**&#x200B;pour ouvrir le brouillon.
 1. Dans la liste des paramètres, cliquez sur la liste déroulante _[!UICONTROL Audience]_ pour afficher toutes les audiences disponibles.
    ![Liste déroulante Audience dans le volet Paramètres de persona](./audience-dropdown.png){width=450}
 1. Select une audience à attribuer à partir de la liste. Le système suggère des audiences recommandées qui s’alignent sur les [!DNL Persona] que vous avez sélectionnés, si un [!DNL Persona] est sélectionné.
