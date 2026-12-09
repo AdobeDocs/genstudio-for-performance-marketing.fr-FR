@@ -6,10 +6,10 @@ feature-set: GenStudio for Performance Marketing
 feature: Generative AI
 role: User
 nudge: true
-source-git-commit: 7863995df08681a8a427277121a5fbeca131c6a9
+source-git-commit: a582a293679d0f59f373cebcd045b4488c632344
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 99%
+source-wordcount: '328'
+ht-degree: 96%
 ---
 
 # Guide d’Adobe GenStudio for Performance Marketing {#user-guide}
@@ -22,6 +22,8 @@ ht-degree: 99%
   + [Approvisionnement du produit](product-provisioning.md)
   + [Configurer [!DNL Brand] autorisations](configure-brand-permissions.md)
   + [Rôles utilisateur](user-roles.md)
+  + [Utilisation de projets](work-with-projects.md)
+  + [Migrer vers le contrôle d’accès basé sur un projet](migrate-project-access-control.md)
   + [Invites actives](effective-prompts.md)
 + Assistants IA {#ai-assistants}
   + [Vue d’ensemble des assistants IA](ai-assistants/overview.md)
@@ -81,7 +83,7 @@ ht-degree: 99%
   + [Travailler avec des modèles](templates/use-templates.md)
   + [Modèles de démarrage](templates/starter-templates.md)
   + [Personnaliser un modèle](templates/customize-template.md)
-  + [&#x200B; Éditeur de code de modèle &#x200B;](templates/code-editor.md)
+  + [ Éditeur de code de modèle ](templates/code-editor.md)
   + [Créer des modèles accessibles](templates/accessibility-for-templates.md)
   + [Utilisation de modèles Express](/help/user-guide/templates/express-templates.md)
   + [Bonnes pratiques relatives aux modèles](templates/best-practices-for-templates.md)
@@ -102,7 +104,7 @@ ht-degree: 99%
   + [Optimiser les activations](activation/troubleshooting.md)
   + Publicités média acheté {#paid-media-ads}
     + [Google Campaign Manager 360](activation/activate-cm360-ad.md)
-    + [&#x200B; LinkedIn &#x200B;](activation/activate-linkedin-ad.md)
+    + [ LinkedIn ](activation/activate-linkedin-ad.md)
     + [Meta](activation/activate-meta-ad.md)
     + [Amazon](activation/activate-amazon-ad.md)
     + [Innovid](activation/activate-innovid-ad.md)
