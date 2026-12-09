@@ -62,7 +62,7 @@ Préparez un mappage des groupes d’utilisateurs, des profils de produit, des p
 
 Les responsables système peuvent créer et publier des directives de marque dans tous les projets auxquels ils ont accès. Les utilisateurs peuvent parcourir les marques publiées dans les projets auxquels ils sont invités. La navigation dans les projets n’ajoute pas automatiquement de référence de marque au projet actuel.
 
-Voir [Approvisionnement du produit](product-provisioning.md), [Rôles et autorisations d’utilisateur](user-roles.md) et [Gestion des projets dans le stockage de l’entreprise](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) pour les tâches d’administration correspondantes.
+Voir [Approvisionnement du produit](product-provisioning.md), [Rôles et autorisations d’utilisateur](user-roles.md) et [Gestion des projets dans le stockage de l’entreprise](https://helpx.adobe.com/fr/enterprise/using/projects-in-business-storage.html) pour les tâches d’administration correspondantes.
 
 Dans la boîte de dialogue **[!UICONTROL Inviter des personnes]**, vérifiez le groupe et le rôle de projet sélectionnés avant d’envoyer une invitation. Les exemples suivants présentent une invitation de l’éditeur et une invitation du commentateur.
 

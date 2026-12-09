@@ -122,7 +122,7 @@ Un _projet_ fournit un emplacement de stockage où certains utilisateurs peuvent
 
 1. Cliquez sur **[!UICONTROL Créer]**. La fenêtre contextuelle _Inviter au projet_ s’ouvre.
 
-Voir [Gérer les projets](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) dans le _Guide d’administration des entreprises et des équipes_.
+Voir [Gérer les projets](https://helpx.adobe.com/fr/enterprise/using/projects-in-business-storage.html) dans le _Guide d’administration des entreprises et des équipes_.
 
 ## Étape 5 : inviter un groupe d’utilisateurs à rejoindre le projet
 
