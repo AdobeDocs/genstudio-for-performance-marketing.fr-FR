@@ -62,7 +62,7 @@ Vous pouvez forcer une version et le déploiement de votre application sans la s
 
 >[!NOTE]
 >
->Le fait de forcer une version et un déploiement remplace votre déploiement existant. **Testez minutieusement votre application** dans un environnement de test.
+>Le fait de forcer une version et un déploiement remplace votre déploiement existant. **Testez d&#39;abord minutieusement votre application** dans un environnement de test.
 
 ```bash
 aio app build --force-build
@@ -84,7 +84,7 @@ Après le déploiement, vous pouvez afficher la nouvelle application dans GenStu
 
 ### Afficher avec une URL
 
-Voir la nouvelle application en ajoutant un paramètre `query` à l’URL de GenStudio for Performance Marketing :
+Affichez la nouvelle application en ajoutant un paramètre `query` à l’URL de GenStudio for Performance Marketing :
 
 ```txt
 https://experience.adobe.com/?ext=https://<my-deployed-add-on>.adobeio-static.net/index.html#/@<ims-org>/genstudio/create
@@ -95,7 +95,7 @@ https://experience.adobe.com/?ext=https://<my-deployed-add-on>.adobeio-static.ne
 Les nouvelles extensions se trouvent à différents emplacements dans l’interface utilisateur, selon le type d’extension que vous avez déployé. Les points d’extension actuellement disponibles sont les suivants :
 
 * Extension de conformité, qui inclut :
-  * [*points d’extension d’invite*](#find-prompt-extensions), qui permettent aux clients d’ajouter un contexte supplémentaire à la génération LLM ; et
+  * [*points d’extension d’invite*](#find-prompt-extensions), qui permettent aux clients d’ajouter un contexte supplémentaire à la génération de LLM, et
   * [*points d’extension de validation*](#find-validation-extensions), qui permettent aux clients de valider le contenu généré à partir du LLM. La validation est souvent associée à l’extension d’invite pour s’assurer que le contenu généré avec une invite étendue est conforme aux exigences du client (par exemple, réclamations relatives à des médicaments ou demandes juridiques)
 * [Extension de la gestion des ressources numériques (DAM)](#find-dam-extensions)
 * [Extension de modèle](#find-template-extensions)
@@ -104,13 +104,13 @@ Les nouvelles extensions se trouvent à différents emplacements dans l’interf
 
 ### Rechercher des extensions d&#39;invite
 
-Les extensions d’invite se trouvent dans la liste déroulante **Modules complémentaires**, dans la **section paramètres** d’un modèle.
+Les extensions d’invite se trouvent dans la liste déroulante **Modules complémentaires**, dans la section **paramètres** d’un modèle.
 
-![Extensions d’invite](./select-prompt-ext.png){width="600" zoomable="yes"}
+![Extensions de l’invite](./select-prompt-ext.png){width="600" zoomable="yes"}
 
 La boîte de dialogue du module complémentaire s’ouvre, vous permettant de sélectionner le contexte supplémentaire à ajouter pour la génération LLM.
 
-![Liste déroulante d’extension de l’invite](./select-prompt-dropdown.png){width="600" zoomable="yes"}
+![Liste déroulante de l’extension de l’invite](./select-prompt-dropdown.png){width="600" zoomable="yes"}
 
 ### Rechercher des extensions de validation
 
@@ -120,7 +120,7 @@ Les extensions de validation se trouvent après une génération d’invite, dan
 
 Exécutez l’extension sélectionnée pour valider le contenu généré.
 
-![Validation valide](./validation-valid.png){width="600" zoomable="yes"}
+![Validation Valide](./validation-valid.png){width="600" zoomable="yes"}
 
 En cas d’erreur, vous pouvez utiliser l’extension pour mettre à jour la copie des expériences par programmation. Cliquez sur le bouton **[!UICONTROL Copier]** pour copier le texte suggéré dans le presse-papiers. Cliquez sur le bouton **[!UICONTROL Appliquer]** pour appliquer le texte à une zone de texte spécifique dans l’expérience générée.
 
@@ -128,13 +128,13 @@ En cas d’erreur, vous pouvez utiliser l’extension pour mettre à jour la cop
 
 ### Rechercher des extensions de gestion des ressources numériques
 
-Les extensions de gestion des ressources numériques (DAM) se trouvent lors de la sélection de contenu dans la **section paramètres** d’un modèle. Consultez le bas de la liste déroulante **Sélectionner l’emplacement** pour afficher les modules complémentaires.
+Des extensions de gestion des ressources numériques (DAM) sont trouvées lors de la sélection de contenu dans la section **paramètres** d’un modèle. Consultez le bas de la liste déroulante **Emplacement Select** pour afficher les modules complémentaires.
 
 ![Extensions DAM](./dam-ext.png){width="600" zoomable="yes"}
 
 ### Rechercher des extensions de modèle
 
-Les extensions de modèle se trouvent dans l’onglet **Application de modèle externe** lors de la sélection d’un modèle. Cet onglet s’affiche uniquement lorsqu’il existe des modèles d’application à sélectionner.
+Les extensions de modèle se trouvent dans l&#39;onglet **Application de modèle externe** lors de la sélection d&#39;un modèle. Cet onglet s’affiche uniquement lorsqu’il existe des modèles d’application à sélectionner.
 
 ![Extensions de modèle](./template-ext.png){width="600" zoomable="yes"}
 
@@ -147,20 +147,20 @@ Si l’extension est enregistrée, le service de traduction fourni est utilisé.
 
 ### Rechercher l’extension de fragment de contenu
 
-L’extension Fragment de contenu dans [!DNL GenStudio for Performance Marketing] remplace le texte dans les expériences d’e-mail générées sur la zone de travail de [!DNL Create] par des entrées d’un référentiel tiers connecté (3P). Après avoir configuré et déployé l’extension, vous permutez la copie de la zone de travail sans quitter votre workflow.
+L’extension Fragment de contenu dans [!DNL GenStudio for Performance Marketing] remplace le texte dans les expériences d’e-mail générées sur la zone de travail [!DNL Create] par des entrées d’un référentiel tiers connecté (3P). Après avoir configuré et déployé l’extension, vous permutez la copie de la zone de travail sans quitter votre workflow.
 
 >[!NOTE]
 >
->La permutation d’extension de fragment de contenu est aujourd’hui disponible pour les expériences **e-mail** sur la zone de travail. La prise en charge du canal **Horizon** sera bientôt disponible.
+>La permutation de l’extension de fragment de contenu est disponible aujourd’hui pour **les expériences d’e-mail** sur la zone de travail. La prise en charge du canal **Horizon** sera bientôt disponible.
 
 **Pour permuter du texte à l’aide de l’extension de fragment de contenu** :
 
 1. Sur la zone de travail, cliquez sur un champ de texte modifiable dans une variante d’e-mail générée.
-1. Cliquez sur **[!UICONTROL Permuter]**.
+1. Cliquez Sur **[!UICONTROL Permuter]**.
    ![Permuter le texte](./subject-line-swap.png){width="400" zoomable="yes"}
-1. Sélectionnez votre référentiel tiers. Votre organisation contrôle les référentiels qui s’affichent et le comportement de l’interface utilisateur du référentiel.
-1. Sélectionnez la réclamation à utiliser comme texte de remplacement pour le champ.
+1. Select votre référentiel tiers. Votre organisation contrôle les référentiels qui s’affichent et le comportement de l’interface utilisateur du référentiel.
+1. Select de la réclamation que vous souhaitez utiliser comme texte de remplacement pour le champ.
 
-Si vous êtes satisfait de votre module complémentaire, vous êtes prêt à le distribuer sans le paramètre `query` .
+Si vous êtes satisfait de votre module complémentaire, vous êtes prêt à le distribuer sans le paramètre `query`.
 
 Vous pouvez maintenant [distribuer votre application](distribute-app.md).
