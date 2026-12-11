@@ -20,14 +20,12 @@ role_v2:
     internal-label: Developer
 source-git-commit: e5011c95e9536d73b1f09d6bc76bb83f121573cd
 workflow-type: tm+mt
-source-wordcount: 338
+source-wordcount: '338'
 ht-degree: 7%
-
 ---
-
 # Commencer à créer des applications extensibles
 
-Les GenStudio for Performance Marketing _modules complémentaires_ sont les applications Adobe App Builder que vous créez pour étendre les fonctionnalités du produit afin de prendre en charge la création et la validation de contenu de votre organisation. Dans l’écosystème GenStudio, les termes applications App Builder, extensions et applications extensibles désignent tous des modules complémentaires.
+Les _modules complémentaires_ de GenStudio for Performance Marketing sont les applications Adobe App Builder que vous créez pour étendre les fonctionnalités du produit afin de prendre en charge la création et la validation de contenu de votre organisation. Dans l’écosystème GenStudio, les termes applications App Builder, extensions et applications extensibles désignent tous des modules complémentaires.
 
 Le framework de module complémentaire GenStudio for Performance Marketing fournit des outils aux organisations pour incorporer leurs propres protocoles de conformité aux réclamations dans le workflow de création de contenu et la validation de GenStudio for Performance Marketing. Avec cet ensemble d’outils, les développeurs et développeuses peuvent créer des applications personnalisées ou des modules complémentaires.
 
@@ -35,7 +33,7 @@ Le framework de module complémentaire GenStudio for Performance Marketing fourn
 
 Ce guide décrit le processus de création de modules complémentaires pour personnaliser et améliorer les principales fonctionnalités de création de contenu pilotées par l’IA de GenStudio for Performance Marketing.
 
-Les développeurs d’applications extensibles pour GenStudio for Performance Marketing utilisent le framework d’ensemble d’outils de développement d’applications d’entreprise Adobe CX standard pour développer et déployer des applications personnalisées, ou modules complémentaires. [Adobe App Builder](https://developer.adobe.com/app-builder/) est au cœur de cet ensemble d’outils de développement.
+Les développeurs d’applications extensibles pour GenStudio for Performance Marketing utilisent le framework d’ensemble d’outils de développement d’applications Adobe CX Enterprise standard pour développer et déployer des applications personnalisées, ou modules complémentaires. [Adobe App Builder](https://developer.adobe.com/app-builder/) est au cœur de cet ensemble d’outils de développement.
 
 La création du module complémentaire comprend les tâches de haut niveau suivantes :
 
@@ -46,7 +44,7 @@ La création du module complémentaire comprend les tâches de haut niveau suiva
 
 ## Configuration de votre environnement
 
-Les développeurs utilisent Adobe App Builder pour créer des modules complémentaires personnalisés pour GenStudio for Performance Marketing. Si vous développez une application personnalisée pour un produit Adobe Creative Experience pour la première fois, familiarisez-vous avec le framework Adobe App Builder. Voir la [documentation d’](https://developer.adobe.com/app-builder/docs/overview/) pour obtenir des tutoriels et des discussions.
+Les développeurs utilisent Adobe App Builder pour créer des modules complémentaires personnalisés pour GenStudio for Performance Marketing. Si vous développez une application personnalisée pour un produit Adobe Creative Experience pour la première fois, familiarisez-vous avec le framework Adobe App Builder. Consultez la [documentation d’App Builder](https://developer.adobe.com/app-builder/docs/overview/) pour obtenir des tutoriels et des discussions.
 
 ### Outils de développement
 
@@ -64,4 +62,4 @@ Le développement de modules complémentaires comprend les outils et ressources 
 
 Adobe App Builder est activé par défaut dans la même organisation IMS que celle dans laquelle GenStudio for Performance Marketing a été configuré.
 
-Après avoir configuré votre environnement, vous pouvez [créer un projet App Builder](create-project.md) et créer votre application.
+Après avoir configuré votre environnement, vous pouvez [créer un projet App Builder](create-project.md) et votre application.
