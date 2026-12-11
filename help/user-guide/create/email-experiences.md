@@ -121,4 +121,4 @@ Lorsque votre entreprise active la permutation de fragments de contenu, vous pou
 
 Votre entreprise choisit les sources de fragments de contenu et les référentiels disponibles. Consultez [Rechercher l’extension de fragment de contenu](/help/extensibility/deploy-app.md#find-content-fragment-extension) pour savoir comment les administrateurs configurent les sources et comment les auteurs permutent la copie de la zone de travail avec **[!UICONTROL Permuter]**.
 
-Vous pouvez également traduire une expérience d’e-mail approuvée dans plusieurs langues sur la zone de travail d’HTML. Voir [ Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md).
+Vous pouvez également traduire une expérience d’e-mail approuvée dans plusieurs langues sur la zone de travail d’HTML. Voir [&#x200B; Traduire et localiser des expériences](/help/user-guide/create/translate-experiences.md).
